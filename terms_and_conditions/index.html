@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endnutzer-Lizenzvereinbarung</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet">
+
+    <style>
+        :root {
+            --var-fs: 1vw;
+            font-size: var(--var-fs);
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        @media screen and (max-width: 1280px) {
+            :root {
+                --var-fs: 1.5vw;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            :root {
+                --var-fs: 2vw;
+            }
+        }
+
+        @media screen and (max-width: 640px) {
+            :root {
+                --var-fs: 2.75vw;
+            }
+        }
+
+        /* Modern Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-slide-in {
+            animation: slideIn 0.6s ease-out forwards;
+        }
+
+        /* Gradient Backgrounds */
+        .gradient-primary {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+
+        .gradient-card {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+        }
+
+        /* Modern Card Styles */
+        .modern-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95) 0%, rgba(51, 65, 85, 0.95) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(217, 119, 6, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        /* Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(217, 119, 6, 0.4);
+        }
+
+        /* Text Glow Effect */
+        .text-glow {
+            text-shadow: 0 0 20px rgba(217, 119, 6, 0.5);
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Terms Content Styling */
+        .terms__paragraph {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .terms__title {
+            color: #f59e0b;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .terms__list {
+            list-style-type: disc;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .terms__list-item {
+            margin-bottom: 0.75rem;
+        }
+
+        .terms__text-highlight {
+            color: #f59e0b;
+            font-weight: 700;
+        }
+
+        .terms__list ul {
+            list-style-type: circle;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 50;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .scroll-top-btn.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+    </style>
+</head>
+
+<body class="document_body gradient-primary min-h-screen">
+<header class="header bg-slate-900/95 backdrop-blur-md border-b border-amber-600/20 sticky top-0 z-40">
+    <div class="header__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto py-6 flex items-center justify-between max-md:flex-col max-md:gap-4">
+        <h1 class="header__title text-3xl text-white uppercase font-black max-md:text-2xl text-glow text-center">
+            ENDNUTZER-LIZENZVEREINBARUNG
+        </h1>
+
+        <a class="btn-primary py-3 px-6 font-black text-white uppercase rounded-xl shadow-xl hover:scale-105 transition-all text-center"
+           href="../">zurück zur Homepage</a>
+    </div>
+</header>
+
+<main class="terms py-16">
+    <div class="terms__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto animate-fade-in">
+        <div class="modern-card rounded-2xl shadow-2xl p-12 max-md:p-6 flex flex-col gap-6">
+            <p class="terms__paragraph">Casinoplatform ist eine Marke im Besitz von PALSAR LIMITED, einer Firma, die unter
+                dem Gesetz der Gibraltar.
+                Die Spiele auf dieser Website werden von SkillOn Net LTD unterstützt und vertrieben. SkillOn Net
+                ltd (das „Unternehmen") ist ein in Malta unter der Nummer C 89956 und der registrierten Adresse 135 High
+                Street, Sliema, Malta, eingetragenes Unternehmen, dessen Zweck ist, Online-Spiele und Spiele über
+                Mobiltelefonanwendungen zu betreiben.</p>
+
+            <p class="terms__paragraph">Die von SkillOn Net International Ltd angebotenen Spiele werden von der MGA
+                Malta Gaming Authority
+                reguliert. Das Unternehmen stellt Ihnen Online- und mobile Spieldienstleistungen zur Verfügung (die
+                "Unternehmens-Dienstleistungen") gemäß den folgenden Geschäftsbedingungen, die in dieser
+                Endnutzer-Lizenzvereinbarung (die "Vereinbarung") aufgeführt sind, und die Sie sorgfältig und
+                vollständig lesen sollten, bevor Sie die Unternehmens-Dienstleistungen oder -Produkte nutzen. Bitte
+                beachten Sie, dass die Vereinbarung eine rechtsverbindliche Vereinbarung zwischen Ihnen und dem
+                Unternehmen darstellt.</p>
+
+            <p class="terms__paragraph">Mit der Registrierung bei dem Unternehmen und/oder der Nutzung der
+                Unternehmens-Dienstleistungen erklären
+                Sie sich mit dieser Vereinbarung in vollem Umfang und ohne Vorbehalte einverstanden. Falls Sie mit einer
+                Vorschrift dieser Vereinbarung nicht einverstanden sind, sollten Sie die Nutzung der
+                Unternehmens-Dienstleistungen unverzüglich einstellen und die RVG-Spiele von Ihrem Computer und
+                Mobiltelefon entfernen.</p>
+
+            <h4 class="terms__title text-2xl">Hinweis:</h4>
+            <p class="terms__paragraph">Wenn Sie in Deutschland spielen oder ein Konto in Deutschland registriert
+                haben, können Sie ab dem 15.
+                Oktober 2020 nur noch an Slot-Spielen teilnehmen.</p>
+
+            <p class="terms__paragraph">Zusätzlich zu den allgemeinen Geschäftsbedingungen dieser Vereinbarung sehen
+                Sie bitte unsere:</p>
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full">Sicherheits- und Datenschutzrichtlinien</li>
+                <li class="terms__list-item w-full">Spielsuchtprävention</li>
+                <li class="terms__list-item w-full">Faires Spiel-Richtlinien</li>
+                <li class="terms__list-item w-full">Auszahlungsrichtlinien</li>
+                <li class="terms__list-item w-full">Bonusrichtlinien</li>
+            </ul>
+            <p class="terms__paragraph">Ebenso wie andere Regeln, Richtlinien und allgemeine Geschäftsbedingungen, die
+                sich auf die Spiele und
+                Werbeaktionen auf unserer Internetseite und/oder unseren Mobiltelefonanwendungen beziehen, die hiermit
+                durch den Verweis auf diese miteinbezogen sind, und zugleich mit anderen Richtlinien, auf die wir Sie im
+                Voraus von Zeit zu Zeit aufmerksam machen werden, verbunden sind.</p>
+
+            <h4 class="terms__title text-2xl">1. Begriffsbestimmungen</h4>
+
+            <p class="terms__paragraph">In dieser Vereinbarung bezeichnet, soweit sich aus dem Zusammenhang nicht
+                eindeutig etwas anderes ergibt:
+            </p>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Freies Übungsspiel:</strong>
+                    Ein Spielmodus, der es dem
+                    Inhaber eines Spielerkontos erlaubt,
+                    die RVG-Spiele durch Nutzung der Gesellschaft-Dienstleistungen zu Übungszwecken zu spielen. Das
+                    Spielen im Übungsmodus umfasst nicht das Wetten mit echtem Geld und beinhaltet nicht die
+                    Möglichkeit, derartige Gelder zu gewinnen oder zu verlieren, aber es ist dennoch denselben
+                    Spielregeln unterworfen wie das Spiel um echtes Geld.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">RVG-Spiel(e):</strong> Ein
+                    freies Übungsspiel und/oder
+                    Spiel(e) um echtes Geld, welche von
+                    Spielern gespielt werden können, die ein aktives Spielerkonto auf unserer Webseite/unseren Webseiten
+                    besitzen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Spielabläufe:</strong> Alle,
+                    nur auf ein bestimmtes freies
+                    Übungsspiel und/oder RVG-Spiel um
+                    echtes Geld anwendbare Abläufe oder Bedingungen, die von der Gesellschaft zusätzlich zu dieser
+                    Vereinbarung veröffentlicht werden.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Spielregeln:</strong> Die
+                    Regeln, die bei Nutzung der
+                    Gesellschaft-Dienstleistungen auf alle
+                    freien Übungsspiele und Spiele um echtes Geld Anwendung finden, einschließlich aller einschlägigen
+                    Abschnitte dieser Vereinbarung und wie in den Spielabläufen des jeweiligen RVG-Spiels dargestellt.
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Interaktives System:</strong>
+                    Die Software, die von den
+                    Gesellschaft-Dienstleistungen
+                    genutzt wird, um den Ausgang freier Übungsspiele und von Spielen um echtes Geld, die durch die
+                    Gesellschaft-Dienstleistungen angeboten werden, zu aktivieren und zu steuern.</li>
+                <li class="terms__list-item w-full"><strong
+                        class="terms__text-highlight">Mobiltelefonanwendung(en):</strong> Alle
+                    Mobiltelefonanwendungen, die der Gesellschaft
+                    gehören, von ihr betrieben und verwaltet werden oder an sie angegliedert sind, sowie alle Programme
+                    oder Dateien oder anderen Inhalte, die von diesen abgeleitet sind und auf die zugegriffen werden
+                    muss oder die auf andere Weise von Ihnen genutzt werden müssen, damit Sie an RVG-Spielen für freies
+                    Übungsspiel und Spielen um echtes Geld teilnehmen können.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Die
+                    Gesellschaft-Dienstleistungen:</strong> Das
+                    Internetspielsystem der Gesellschaft auf der
+                    Webseite/den Webseiten und/oder auf Mobiltelefonanwendungen, einschließlich der dazugehörigen
+                    Dienstleistungs- und Spielaktivitäten, wie auf verschiedenen Webseiten und/oder
+                    Mobiltelefonanwendungen angeboten und aufgeführt.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Spiel:</strong> Jeden Kauf
+                    eines unserer RVG-Spiele mit
+                    echtem Geld zum Zweck der
+                    Online-Wette.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Spieler:</strong> Jede Person
+                    über 18 Jahren, die ein
+                    gültiges Spielerkonto bei der
+                    Gesellschaft zum Zweck der Online-Wette besitzt.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Spielerkonto:</strong> Ein
+                    persönliches Konto, das von
+                    einem Individuum nur für dieses
+                    Individuum eröffnet wird und bei uns geführt wird, um dieser Person das Spielen von RVG-Spielen
+                    unter Nutzung der Gesellschaft-Dienstleistungen, sowohl für freie Übungsspiele als auch für Spiele
+                    um echtes Geld, zu ermöglichen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Spiel um echtes Geld:</strong>
+                    Der Spielmodus, der es dem
+                    Inhaber eines Spielerkontos
+                    ermöglicht, unter Nutzung der Gesellschaft-Dienstleistungen die RVG-Spiele zu spielen, was das
+                    Wetten mit echtem Geld und die Möglichkeit, solche Gelder zu gewinnen und zu verlieren, beinhaltet.
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">RVG:</strong> Jedes
+                    individuelle Angebot, eine Wette unter
+                    Nutzung der
+                    Gesellschaft-Dienstleistungen durch den Kauf eines zufällig generierten Wertes abzugeben.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">RVG-Spiel(e):</strong> Freies
+                    Übungsspiel und/oder
+                    Spiel(e) um echtes Geld, welche von
+                    Spielern gespielt werden können, die ein gültiges Spielerkonto über die
+                    Gesellschaft-Dienstleistungen besitzen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Uns, wir oder unser:</strong>
+                    Die Gesellschaft und/oder
+                    jedwede Tochtergesellschaften,
+                    angegliederte Unternehmen, Geschäftsführer, leitende Angestellte und Mitarbeiter der Gesellschaft.
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Die
+                    Gesellschaft-Partner:</strong> Jegliche
+                    Tochtergesellschaften, Stellvertreter,
+                    Subunternehmer und/oder Geschäftspartner der Gesellschaft, einschließlich White-Label-Partnern.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Benutzername und
+                    Passwort:</strong> Den Benutzernamen und
+                    das Passwort, welche Sie bei der
+                    Registrierung zur Nutzung der Gesellschaft-Dienstleistungen auswählen und die personenbezogen sind
+                    und nur von Ihnen für das freie Übungsspiel oder das Spiel um echtes Geld verwendet werden dürfen.
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Website:</strong> Jede
+                    Webseite, die von der Gesellschaft
+                    besessen, betrieben, mit ihr
+                    verbunden oder von ihr verwaltet wird sowie jedes Programm und jede Datei sowie jeder andere Inhalt,
+                    der daraus abgeleitet ist, Zugang zu welchem nötig ist oder der anders dazu benutzt werden muss, um
+                    Ihnen die Teilnahme an RVG-Spielen am freien Übungsspiel und am Spiel um echtes Geld zu ermöglichen.
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">White-Label-Partner:</strong>
+                    Einen Rechtsträger, der
+                    Eigentümer einer Internetseite
+                    und/oder eines Mobiltelefonunternehmens ist, welche bestimmte Funktionen, wie z.B. Marketing und
+                    Werbung, in Zusammenhang mit den Gesellschaft-Dienstleistungen erfüllen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">Sie, Ihr oder Nutzer:</strong>
+                    Den Nutzer der
+                    Gesellschaft-Dienstleistungen für freies
+                    Übungsspiel und/oder Spiele um echtes Geld.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">2. Einhaltung gesetzlicher Vorschriften</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">2.1</strong> Die Verfügbarkeit
+                    der
+                    Gesellschaft-Dienstleistungen stellt kein Angebot und
+                    keine Aufforderung unsererseits dar, die Gesellschaft-Dienstleistungen zu nutzen, wenn Sie sich in
+                    einem Land oder einer Region aufhalten, in dem/der ein solcher Gebrauch gegenwärtig gesetzlich
+                    verboten ist oder in einem Rechtsraum, in dem die Gesellschaft sich nach alleinigem Ermessen dafür
+                    entscheidet, die Gesellschaft-Dienstleistungen nicht anzubieten.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">2.2</strong> Sie übernehmen
+                    die alleinige Verantwortung
+                    dafür, festzustellen, ob Ihre
+                    Nutzung der Gesellschaft-Dienstleistungen in dem Land/der Region, in dem/der Sie leben und/oder in
+                    dem Land/der Region, in der Sie sich zur Nutzung der Gesellschaft-Dienstleistungen einloggen,
+                    rechtlich zulässig ist. Die Gesellschaft ist nicht verantwortlich für jedwede illegale oder
+                    unbefugte Nutzung der Gesellschaft-Dienstleistungen durch Sie, da wir außerstande sind, die
+                    Gesetzmäßigkeit der Nutzung in jedem Rechtsraum zu überprüfen, und es ist Ihre alleinige
+                    Verantwortlichkeit, die Rechtmäßigkeit der Nutzung der Gesellschaft-Dienstleistungen vor dem Login
+                    zu überprüfen. Bitte konsultieren Sie einen Rechtsbeistand in dem einschlägigen Rechtsraum, wenn Sie
+                    Zweifel hinsichtlich der Rechtmäßigkeit Ihrer Nutzung der Gesellschaft-Dienstleistungen gemäß den
+                    Gesetzen eines Rechtsraums haben, der auf Sie zutrifft.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">2.3</strong> Laut Gesetz
+                    dürfen Sie die
+                    Gesellschaft-Dienstleistungen nur nutzen, wenn Sie
+                    achtzehn (18) Jahre alt sind oder volljährig, wie durch die Gesetze des Landes, in dem Sie leben,
+                    bestimmt; dies gilt nur, wenn das Alter der Volljährigkeit in Ihrem Rechtsraum achtzehn (18) Jahre
+                    oder mehr beträgt („Volljährigkeit"). Wenn Sie nicht volljährig sind und unsere Dienste für
+                    Echtgeldspiel nutzen, während Sie in Großbritannien sind, machen Sie sich strafbar.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">2.4</strong> Wir behalten uns
+                    das Recht vor, zu jeder Zeit
+                    von Ihnen einen Nachweis Ihres
+                    Alters zu verlangen, um zu verhindern, dass Minderjährige die Dienste des Unternehmens nutzen.
+                    Darüber hinaus behalten wir uns das Recht vor, Ihr Spielerkonto zu sperren, zu löschen oder Sie
+                    übergangsweise oder dauerhaft für die Nutzung der Dienste des Unternehmens zu blockieren, wenn Sie
+                    keinen ausreichenden Altersnachweis erbracht haben oder es Grund zur Annahme gibt, dass Sie
+                    minderjährig sind und Sie innerhalb von fünf (5) Tagen ab Nachfrage keinen gegenteiligen Nachweis
+                    erbracht haben. Ihr Spielerkonto wird geschlossen, Gewinne verfallen und Auszahlungen werden auf das
+                    Konto zurückgezahlt, von dem das Geld eingezahlt wurde. Derartige Entscheidungen sind endgültig,
+                    verbindlich und können nicht angefochten werden.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">2.5</strong> Während des
+                    Anstellungszeitraums und für
+                    einen Zeitraum von 24 Monaten danach
+                    ist es weder den leitenden Angestellten, Geschäftsführern, Mitarbeitern, Beratern oder Vertretern
+                    der Gesellschaft oder einem der mit ihr verbundenen Unternehmen oder ihren Zulieferern,
+                    Zwischenhändlern oder White-Label-Partnern noch jedem anderen Zulieferer oder Zwischenhändler
+                    gestattet, die Gesellschaft-Dienstleistungen direkt oder indirekt zu nutzen. Diese Einschränkung
+                    gilt auch für die Angehörigen der genannten Personen; als „Verwandte" gelten, nicht abschließend,
+                    die Ehegatten, Lebensgefährten, Eltern, Kinder und Geschwister.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">3. Gewerbliche Schutzrechte</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">3.1</strong> Um jegliche
+                    Zweifel auszuschließen, ist die
+                    Gesellschaft der Eigentümer oder
+                    Nutzungsberechtigte der Urheberrechte, Markenrechte und sonstigen gewerblichen Schutzrechte und/oder
+                    des interaktiven Systems und der RVG-Spiele, die über die Gesellschaft-Dienstleistungen angeboten
+                    werden. Spieler und zukünftige Spieler erwerben durch die Nutzung der Gesellschaft-Dienstleistungen
+                    keine Rechte an diesen. Zusätzlich gilt, dass andere Inhalte, die mit den
+                    Gesellschaft-Dienstleistungen in Zusammenhang stehen, einschließlich, aber nicht beschränkt auf,
+                    Software, Bilder, Abbildungen, Grafiken, Fotografien, Animationen, Videos, Musik, Audio und Texte
+                    ("Inhalt der Site und der Mobiltelefonanwendung") der Gesellschaft oder einem ihrer Unternehmen
+                    und/oder ihren Lizenzgebern gehören und durch Urheberrechte und/oder andere gewerblichen
+                    Schutzrechte oder andere Rechte geschützt sind. Spieler und zukünftige Spieler erkennen an und
+                    erklären sich damit einverstanden, dass es ihnen nur gestattet ist, die
+                    Gesellschaft-Dienstleistungen so zu nutzen, wie es ausdrücklich in dieser Vereinbarung ausgeführt
+                    ist, und dass solche Spieler und zukünftigen Spieler keine Rechte am Inhalt der Seite und der
+                    Mobiltelefonanwendung oder an Teilen dieser erwerben. Unter keinen Umständen dürfen Sie den Inhalt
+                    der Seite und der Mobiltelefonanwendung ohne das vorherige schriftliche Einverständnis der
+                    Gesellschaft verwenden.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">3.2</strong> Jeglicher Inhalt
+                    und die gesamte Nutzung der
+                    Gesellschaft-Dienstleistungen
+                    dient ausschließlich persönlichen, nicht kommerziellen Zwecken. Jede andere Nutzung ist strengstens
+                    untersagt, und Sie allein sind haftbar für jedwede Schäden, Kosten oder Aufwendungen, die aus oder
+                    in Zusammenhang mit der Begehung verbotener Aktivitäten entstehen.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">4. Nutzung eines Spielerkontos</h4>
+
+            <p class="terms__paragraph">Um sich einzuloggen und RVG-Spiele mittels der Gesellschaft-Dienstleistungen
+                zu spielen, unabhängig
+                davon, ob es sich um freie Übungsspiele oder Spiele um echtes Geld handelt, müssen Sie ein Spielerkonto
+                eröffnen, welches Ihre Gesellschaft-Kennung darstellt, solange Sie die Gesellschaft-Dienstleistungen
+                nutzen.</p>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1</strong> Durch das
+                    Eröffnen eines Spielerkontos
+                    bestätigen und erkennen Sie an, dass:
+                    <ul class="terms__list pl-5">
+                        <li class="terms__list-item w-full">Sie dürfen Ihren Wohnsitz nicht in den USA haben.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.1</strong> Sie
+                            mindestens 18 Jahre alt sind
+                            oder das in Ihrem Land zur
+                            Volljährigkeit gesetzlich festgelegte Mindestalter erreicht haben.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.2</strong> Sie
+                            alle notwendigen Daten, um ein
+                            Spielerkonto zu eröffnen,
+                            bekanntgeben; zu diesen Daten gehören Name, Adresse, E-Mail-Adresse oder Telefonnummer.
+                            Registrierungsdaten zu aktualisieren. Sie erklären sich hiermit ausdrücklich einverstanden,
+                            dass wir nach unserem eigenen Ermessen, einige oder alle Ihre Daten, die Sie uns über die
+                            Gesellschaft-Dienstleistungen haben zukommen lassen, zum Zwecke der Durchführung
+                            verschiedener Abläufe, die für die Ausführung der Gesellschaft-Dienstleistungen erforderlich
+                            sind, an Gesellschaft-Partner weitergeben dürfen. Bitte sehen Sie für weitere Informationen
+                            unsere Datenschutzregeln ein, die Sie hiermit akzeptieren. Sollte jedwede Information, die
+                            Sie uns zukommen lassen falsch, ungenau, irreführend oder in sonstiger Weise nicht
+                            vollständig sein, begehen Sie einen Vertragsbruch, und wir behalten uns das Recht vor, Ihr
+                            Spielerkonto mit sofortiger Wirkung zu schliessen und/oder Sie daran zu hindern, die
+                            Gesellschaft-Dienstleistungen zu benutzen – zusätzlich zu sonstigen Maßnahmen, zu denen wir
+                            uns womöglich entschließen.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.3</strong> Ihr
+                            Gesellschaft-Spielerkonto nur
+                            Ihrem persönlichen Gebrauch dient,
+                            und das auf Ihrem Spielerkonto angelegte Guthaben nur für das Spielen mittels der
+                            Gesellschaft-Dienstleistungen verwendet werden kann.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.4</strong> Das
+                            Guthaben auf Ihrem Spielerkonto
+                            wird nicht verzinst. Sie können
+                            bei der Nutzung der Gesellschaft-Dienstleistungen keine Wetten abschließen, deren Betrag
+                            größer ist als die Gesamtsumme der Gelder auf Ihrem Spielerkonto.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.5</strong> Sie
+                            sind voll verantwortlich für
+                            die Zahlung aller Beträge, die Sie
+                            Gesellschaft schulden.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.6</strong> Sie
+                            dürfen kein bereits
+                            existierendes Spielerkonto unter Ihrem Namen
+                            bei SkillOn Net International LTD haben und die Dienste des Unternehmens auch nicht über
+                            das Spielerkonto Dritter mit Ihren Kreditkartendaten nutzen.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.7</strong> Sie
+                            verstehen die Methoden, Regeln
+                            und Verfahren der
+                            Gesellschaft-Dienstleistungen und von Internet-Glücksspielen im Allgemeinen vollständig.
+                        </li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.1.8</strong> Sie
+                            sind allein verantwortlich für
+                            alle Telekommunikations- und
+                            Internetzugangsdienstleistungen und für andere Genehmigungen und Zulassungen, die im
+                            Zusammenhang mit der Nutzung der Gesellschaft-Dienstleistungen erforderlich sind.</li>
+                    </ul>
+                </li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.2</strong> Sie sind
+                    verantwortlich dafür, die
+                    Vertraulichkeit Ihres Spielerkontos,
+                    einschließlich Ihres Benutzernamens und Ihres Passworts, zu bewahren, und dafür, den Zugang zu Ihrem
+                    Computer zu beschränken.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.3</strong> Sie sind allein
+                    verantwortlich für alle
+                    Transaktionen, die in Bezug auf Ihr
+                    Spielerkonto unter Verwendung ihres Benutzernamens und Ihres Passworts vorgenommen werden.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.4</strong> Wenn Sie sich
+                    registrieren und/oder eine
+                    Einzahlung unter Verwendung einer
+                    Bank-ID oder einer anderen Form der elektronischen Verifizierung vornehmen, sind Sie dafür
+                    verantwortlich, die Details im Zusammenhang mit Ihrer Bank-ID sicher aufzubewahren.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.5</strong> <strong
+                        class="terms__text-highlight">Inaktive Konten:</strong>
+                    <ul class="terms__list pl-5">
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.5.1</strong> Wenn
+                            Sie sich während zwölf (12)
+                            aufeinanderfolgenden Monaten nicht
+                            in Ihr Spielerkonto eingeloggt haben, wird Ihr Spielerkonto als "inaktives Konto"
+                            betrachtet.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.5.2</strong> Sobald
+                            ein Konto inaktiv wird,
+                            berechnen wir eine monatliche
+                            Wartungsgebühr von 5€ für den Saldo eines solchen inaktiven Kontos.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.5.3</strong> Die
+                            monatliche Wartungsgebühr wird
+                            nicht berechnet, wenn das inaktive
+                            Konto kein Guthaben aufweist.</li>
+                    </ul>
+                </li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.6</strong> Um Guthaben von
+                    inaktiven Konten oder
+                    geschlossenen Konten abzuheben, können
+                    Spieler sich jederzeit einloggen und eine Auszahlung sämtlicher auf dem Konto vorhandener Gelder
+                    beantragen.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.7</strong> Der deutsche
+                    Gesetzgeber hat zum 01.07.2012
+                    eine Besteuerung des Wetteinsatzes
+                    bei Sportwetten eingeführt. Die Steuer beträgt nach § 17 des Rennwett- und Lotteriegesetzes 5% des
+                    Wetteinsatzes.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.8</strong> Für deutsche und
+                    österreichische Spieler: Wir
+                    erheben eine BuyWin-Gebühr in
+                    Höhe von 5,3% auf alle Einsätze.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.9</strong> Sie dürfen keine
+                    Konten an/von andere(n)
+                    Spieler(n) verkaufen, übertragen
+                    und/oder erwerben. Es ist weiterhin verboten, Guthaben zwischen Spielerkonten hin und herzuschieben.
+                </li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.10</strong> Sie können Ihr
+                    Konto jederzeit schließen. In
+                    diesem Fall erstatten wir Ihnen
+                    unter Anwendung der geltenden Auszahlungsgebühren alle Gelder auf Ihrem Konto.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.11</strong> Ihr Spielerkonto
+                    führt ein Echtgeld- und ein
+                    Bonusgeldguthaben. Wenn Sie beide
+                    Guthabenarten auf Ihrem Konto haben, wird bei Ihrem nächsten Einsatz zuerst Ihr Echtgeldguthaben
+                    verwendet.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.12</strong> Sie können sich
+                    nach eigenem Ermessen für
+                    eine bestimmte oder unbestimmte Zeit
+                    für die Nutzung der Dienste des Unternehmens sperren lassen.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.13</strong> Sie können zudem
+                    ein Limit für Ihre
+                    maximalen Verluste, maximalen Einsätze
+                    und/oder maximale Spielzeit pro Sitzung einstellen.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.14</strong> Bestimmte
+                    Dienste beinhalten unsere
+                    "BuyWin"-Funktion. Für diese Dienste (die
+                    "BuyWin-Dienste") wird für jeden Einsatz eine Gebühr ("BuyWin-Gebühr") erhoben.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.15</strong> Die
+                    BuyWin-Gebühr wird zusammen mit Ihrem
+                    Einsatz von Ihrem Spielerkonto
+                    abgezogen, wie hier beschrieben.</li>
+
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">4.16</strong> Wenn Sie
+                    Bonusgelder für Ihren Einsatz bei
+                    einem BuyWin-Dienst verwenden,
+                    ziehen wir die BuyWin-Gebühr von Ihrem Bonusguthaben ab.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">5. Sicherheitsmaßnahmen</h4>
+
+            <p class="terms__paragraph">Das interaktive System des Unternehmens ist eine geschützte Umgebung, die es
+                einem Spieler nur dann
+                erlaubt, auf die Dienstleistungen zuzugreifen, wenn ein Spieler unsere geschützten Netzwerke passiert
+                hat, die eine Verschlüsselung für Benutzernamen- und Passwortdaten verwenden, die auf dem neuesten Stand
+                der Technik ist. Sie werden keinen Zugang zu den Dienstleistungen des Unternehmens erhalten, ohne unser
+                Anmeldeverfahren zur Kundensicherheit zu passieren, und jeder Spieler, der unser interaktives System
+                umgeht, wird in vollem Umfang des Gesetzes strafrechtlich verfolgt.</p>
+
+            <h4 class="terms__title text-2xl">6. Untersagte Nutzungen der Dienstleistungen des Unternehmens</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">6.1</strong> Sie bestätigen und
+                        erkennen hiermit an, dass</p>
+                    <ul class="terms__list pl-5">
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.1</strong> Sie
+                            keine Gelder hinterlegen, die
+                            aus kriminellen und/oder anderen
+                            unerlaubten Aktivitäten stammen.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.2</strong> Sie
+                            nicht vorhaben, Ihr
+                            Spielerkonto in Zusammenhang mit kriminellen
+                            Aktivitäten zu verwenden.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.3</strong> Sie Ihr
+                            Spielerkonto im
+                            Zusammenhang mit den Dienstleistungen des
+                            Unternehmens nicht für irgendeinen verbotenen oder ungesetzlichen Zweck verwenden oder
+                            vorhaben zu verwenden oder vorhaben, dies irgendeiner anderen Person zu gestatten,
+                            einschließlich, aber nicht beschränkt nur auf, Betrug oder Geldwäsche, gemäß den Gesetzen
+                            Ihres Rechtsraums oder anderer einschlägiger Gesetze irgendeines anderen Rechtsraums.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.4</strong> die
+                            Details der Kredit-/Debitkarte
+                            oder irgendeines anderen
+                            Zahlungsmittels, das verwendet wird, um Geld auf Ihr Spielerkonto einzuzahlen, korrekt sind,
+                            und die Sie bei der Registrierung zur Nutzung der Dienstleistungen des Unternehmens
+                            angegeben haben. Ebenso diejenigen Details, die bei der Registrierung des Inhabers des
+                            Spielerkontos sind, und dass diese Karten weder gestohlen noch als verloren gemeldet worden
+                            sind.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.5</strong> Sie bei
+                            uns kein Spielerkonto
+                            besessen haben, das aufgelöst oder
+                            gesperrt wurde, und dass Sie uns weder jetzt noch zu einem früheren Zeitpunkt mitgeteilt
+                            haben, dass Sie unter einer Spielsucht leiden.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.6</strong> Sie
+                            nicht in die Dienstleistungen
+                            des Unternehmens eindringen, auf
+                            sie zugreifen oder versuchen, in die Dienstleistungen einzudringen. In jedem Fall eines
+                            Verdachts auf Eindringen in die Dienstleistungen des Unternehmens werden wir Ihr
+                            Spielerkonto unmittelbar auflösen, alle durch das Konto verfügbaren Gelder einziehen und die
+                            zuständigen Behörden benachrichtigen.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.7</strong> Sie
+                            sich nicht absichtlich von
+                            einem RVG-Spiel ausloggen, während Sie
+                            die Dienstleistungen des Unternehmens nutzen.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">6.1.8</strong> Sie
+                            sich an keinerlei
+                            betrügerischen, geheimen, abgesprochenen oder
+                            sonstigen unerlaubten Handlungen in Bezug auf Ihre Teilnahme oder die Teilnahme Dritter an
+                            den Spielen beteiligen.</li>
+                    </ul>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">6.2</strong> Sollten irgendwelche
+                        verdächtigen, unzulässigen,
+                        betrügerischen oder
+                        illegalen Aktivitäten durch die Nutzung der Dienstleistungen des Unternehmens versucht und/oder
+                        ausgeführt werden, sind wir berechtigt, Ihr Spielerkonto aufzulösen und/oder zu sperren und alle
+                        Gelder, die auf dem Konto verfügbar sind, einzuziehen.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">6.3</strong> „Künstliche
+                        Intelligenz" - Robote: Es ist nicht
+                        gestattet, Software, die
+                        unserer Meinung nach mit künstlicher Intelligenz ausgestattet ist, zu verwenden ("AI Software")
+                        in Verbindung mit der Nutzung des Services.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">6.4</strong> Falls Sie vermuten,
+                        dass ein Spieler die Nutzung
+                        der Dienste mit einem
+                        anderen Spieler diskutiert oder Betrug Absprache macht, bitte informieren Sie sofort das
+                        Unternehmen per E-Mail Contact Us.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">6.5</strong> Wir sind unter keinen
+                        Umständen für jedwede
+                        Verluste oder Schäden
+                        verantwortlich, die durch verdächtige, unzulässige, betrügerische, ungesetzliche oder auf andere
+                        Weise illegale Nutzung der Dienstleistungen unseres Unternehmens und/oder unserer Webseite(s)
+                        durch einen Nutzer oder irgendein anderes Individuum entstehen, das ein gültiges Spielerkonto
+                        benutzt.</p>
+                </li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">7. Währung und Zahlungsarten</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.1</strong> Um Zweifel zu
+                        vermeiden, wird hiermit erklärt,
+                        dass sofern in dieser
+                        Vereinbarung auf eine Währung Bezug genommen wird, die bezeichnete Währung entweder der Euro (€)
+                        und/oder jede andere Währung sein kann, die von uns akzeptiert wird.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.2</strong> Ein Spieler, der in
+                        Besitz eines gültigen
+                        Spielkontos ist, kann Gewinne
+                        gemäß den in der Auszahlungspolitik beschriebenen Auszahlungsgrenzen vornehmen.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.3</strong> Es ist Ihnen bekannt,
+                        dass alle finanziellen
+                        Kontotransaktionen von uns oder
+                        durch dritte Personen, in Form von elektronischen Zahlungsabwicklern und/oder Finanzinstituten,
+                        in unserem Namen durchgeführt werden.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.4</strong> Wir behalten uns das
+                        Recht vor, die Annahme und
+                        Zahlung durch jedwede
+                        Zahlungsmittel zu verweigern.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.5</strong> Es ist Ihnen bekannt,
+                        dass Sie durch die Annahme
+                        einer Ihnen von uns
+                        angebotenen Bonuszahlung an die Regeln und Vorschriften unserer Bonusregeln gebunden sind.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.6</strong> Es ist uns gestattet,
+                        zu jeder Zeit jedes
+                        positive Guthaben auf Ihrem
+                        Spielerkonto mit jedem Betrag, den Sie uns schulden, zu verrechnen.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.7</strong> Alle Einzahlungen auf
+                        Ihr Spielerkonto müssen von
+                        einer einzigen
+                        Zahlungsquelle erfolgen, wie z.B. einer Kreditkarte, Debitkarte oder Charge-Karte, bei der Sie
+                        als Kontoinhaber genannt werden.</p>
+                </li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">7.8</strong> Allgemeine
+                        Nutzungsbedingungen für E-Gutscheine
+                        der E-pro Solution (v2.2)
+                    </p>
+                    <ul class="terms__list pl-5">
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">E-PRO</strong> ist
+                            eine Zahlungsmethode des
+                            E-Geld-Dienstleisters EMP Corp, die auf
+                            E-Geld und einem E-Wallet basiert.</li>
+                        <li class="terms__list-item w-full">Von <strong class="terms__text-highlight">First
+                            Remit</strong> weiterverkaufte E-Pro
+                            E-Gutscheine werden in Ihrer
+                            Kreditkartenabrechnung als "Online-Zahlung" angezeigt.</li>
+                        <li class="terms__list-item w-full">Ein <strong
+                                class="terms__text-highlight">E-GUTSCHEIN</strong>, der elektronisches Geld
+                            darstellt, wird bei einer
+                            Vermittlung von EMP Corp erzeugt, um auf der HÄNDLERSEITE angebotene Dienstleistungen zu
+                            bezahlen.</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">8. Rückerstattungsrichtlinien</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">8.1</strong> Für Geldbetrüge,
+                    die Umsatzbedingungen oder
+                    anderen Einschränkungen
+                    unterliegen, kann keine Rückerstattung erfolgen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">8.2</strong> Eine
+                    Rückerstattungsanfrage kann nur dann
+                    berücksichtigt werden, wenn sie
+                    innerhalb von vierundzwanzig (24) Stunden nach der vermeintlichen Transaktion gestellt wird oder
+                    innerhalb von dreißig (30) Tagen, wenn der Spieler Grund zur Annahme hat, dass Dritte (oder
+                    Minderjährige) sein Spielerkonto genutzt haben.</li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">8.3</strong> Wenn Ihre
+                        Erstattungs- oder Rückbuchungsanfrage
+                        uns gemäß unserer
+                        rechtlichen und/oder lizenzrechtlichen Verpflichtungen oder im Rahmen der Betrugsprävention dazu
+                        verpflichtet, weitere Nachweise Ihrer Identität von Ihnen zu verlangen, so behalten wir uns das
+                        Recht vor, alle Rückerstattungen oder Rückbuchungen solange zurückzuhalten, bis Ihre Identität
+                        gemäß dem geltenden Recht verifiziert wurde.</p>
+                    <p class="terms__paragraph">Umstände, die einen Nachweis Ihrer Identität verlangen können,
+                        beinhalten unter anderem Fälle, in
+                        denen Sie eine Auszahlung über eine andere Zahlungsmethode beantragen, als Sie für Ihre
+                        Einzahlung genutzt haben oder Fälle, in denen Grund zur Annahme besteht, dass der Spieler das
+                        betreffende Spielerkonto nicht in seinem eigenen Namen, sondern im Namen Dritter eröffnet hat.
+                    </p>
+                    <p class="terms__paragraph">Bei der Durchführung der Identitätsprüfungen gemäß Abschnitt
+                        <strong class="terms__text-highlight">8.3</strong> verlangen wir
+                        zusätzliche Belege im gesetzlich zulässigen Umfang, um sicherzustellen, dass wir unseren
+                        rechtlichen und lizenzrechtlichen Verpflichtungen nachkommen.
+                    </p>
+                    <p class="terms__paragraph">Sollten Sie unsere Identitätsprüfung nicht bestehen, ergreifen wir
+                        weitere von uns verlangte
+                        Maßnahmen, um sicherzustellen, dass wir unseren rechtlichen und lizenzrechtlichen
+                        Verpflichtungen nachkommen. In diesem Fall können wir uns gezwungen sehen, Ihre Erstattungs-
+                        oder Rückbuchungsanfrage abzulehnen, Ihr Konto zu schließen und sogar Ihr Guthaben verfallen zu
+                        lassen.</p>
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">8.4</strong> Entgegen aller
+                    Angaben in den
+                    Rückerstattungsrichtlinien, der Bonusrichtlinien
+                    oder anderer zusätzlicher Bedingungen oder Vorschriften, die die Bereitstellung sämtlicher
+                    glücksspielbezogener Aktionen Ihnen gegenüber betreffen, dürfen Sie die folgenden Gelder abheben:
+                    <ul class="terms__list pl-5">
+                        <li class="terms__list-item w-full">(i) Ihr Einzahlungsguthaben,</li>
+                        <li class="terms__list-item w-full">(ii) Gewinne aus Einsätzen mit diesem Einzahlungsguthaben;
+                            und</li>
+                        <li class="terms__list-item w-full">(iii) Gewinne aus Boni, die keinen Umsatzbedingungen oder
+                            anderen Einschränkungen
+                            unterliegen (oder für die diese bereits erfüllt wurden).</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">9. Beschwerden</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">9.1</strong> Wenn Sie eine
+                    Beschwerde haben, finden Sie
+                    hier den entsprechenden Link mit dem
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">9.2</strong> Wir werden uns
+                    nach besten Kräften bemühen,
+                    ein gemeldetes Anliegen
+                    unverzüglich zu untersuchen. Beschwerden werden intern je nach Dringlichkeit und Art der Beschwerde
+                    weitergereicht und sobald eine Lösung gefunden wurde, wird Ihnen diese sofort mitgeteilt.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">9.3</strong> Wenn Sie eine
+                    Anfrage bezüglich einer
+                    Transaktion haben, können Sie uns auch
+                    kontaktieren und dabei die genauen Details Ihrer Anfrage angeben. Wir prüfen alle beanstandeten oder
+                    umstrittenen Transaktionen. Unsere Entscheidung ist endgültig (gemäß den Bestimmungen für
+                    Großbritannien).</li>
+                <li class="terms__list-item w-full">
+                    <p class="terms__paragraph"><strong class="terms__text-highlight">9.4</strong> Wenn Sie mit der
+                        Bearbeitung Ihrer Beschwerde
+                        durch uns nicht zufrieden
+                        sind, können Sie Ihre Beschwerde entweder bei unserer Streitschlichtungsabteilung (ADR)
+                        CasinoReviews oder bei der Malta Gaming Authority einreichen.</p>
+                    <p class="terms__paragraph">Die Kontaktdaten für CasinoReviews lauten:<br>
+                        Email: <a href="mailto:info@casinoreviews.com" class="text-amber-500 hover:text-amber-400 transition-colors underline">info@casinoreviews.com</a><br>
+                        Beschwerden müssen über das Formular auf der folgenden Webseite eingereicht werden:
+                        href="https://www.casinoreviews.com" class="text-amber-500 hover:text-amber-400 transition-colors underline">Casinoreviews</a></p>
+                    <p class="terms__paragraph">Die Kontaktdaten für die MGA lauten:<br>
+                        Addrese: Malta Gaming Authority Building SCM 02-03, Level 4, SmartCity Malta, Ricasoli SCM1001,
+                        Malta<br>
+                        Tel.: +356 2546 000<br>
+                        Beschwerden müssen über das Formular auf der folgenden Webseite eingereicht werden:
+                        href="https://www.mga.org.mt/player-hub/lodge-a-complaint/" class="text-amber-500 hover:text-amber-400 transition-colors underline">https://www.mga.org.mt/player-hub/lodge-a-complaint/</a>
+                    </p>
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">9.5</strong> Wenn Sie aus der
+                    Europäischen Union spielen,
+                    können Sie sich bezüglich aller
+                    Streitigkeiten im Zusammenhang mit den Diensten des Unternehmens an die Online
+                    Streitbeilegungsplattform der Europäischen Kommission unter
+                    href="https://europa.eu/consumers/odr" class="text-amber-500 hover:text-amber-400 transition-colors underline">europa.eu/consumers/odr</a> wenden.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">10. Gewährleistungsausschluss</h4>
+
+            <p class="terms__paragraph"><strong class="terms__text-highlight">DAS RVG-SPIEL, INTERAKTIVE SYSTEM UND DER
+                INHALT DER SEITE UND DER
+                MOBILTELEFONANWENDUNG</strong>
+                werden in der vorliegenden Form bereitgestellt. Wir geben keine Garantie oder Risikodarstellung, weder
+                ausdrücklich noch implizit (weder durch Gesetz, Satzung oder auf andere Weise), einschließlich, aber
+                nicht beschränkt auf konkludente Garantien und Voraussetzungen für die Marktgängigkeit,
+                zufriedenstellende Qualität, Eignung für einen besonderen Zweck, Vollständigkeit oder Genauigkeit des
+                RVG-Spiels, interaktiven Systems, des Inhalts der Seite und der Mobiltelefonanwendung oder Verletzung
+                anwendbarer Gesetze oder Regulierungen.</p>
+
+            <p class="terms__paragraph">Wir übernehmen keine Garantie dafür, dass das RVG-Spiel, das interaktive
+                System oder der Inhalt der Seite
+                und der Mobiltelefonanwendung Ihren Anforderungen entsprechen, ununterbrochen, pünktlich, sicher oder
+                frei von Irrtümern sein wird, oder dass Fehler korrigiert werden, oder dass die Software oder der
+                Server, oder das Mobiltelefon, die es verfügbar machen, frei von Viren oder Programmierfehlern sind oder
+                die volle Funktionsfähigkeit, Genauigkeit und Verlässlichkeit des Materials verkörpern, noch für
+                Ergebnisse oder die Genauigkeit von Informationen, die Sie durch die Dienstleistungen des Unternehmens
+                erhalten.</p>
+
+            <p class="terms__paragraph">Im Falle von System- oder Kommunikationsfehlern, Bugs oder Viren, die im
+                Zusammenhang mit der
+                Kontoabrechnung oder anderen Elementen der Dienste des Unternehmens oder des interaktiven Systems stehen
+                oder zu einem Verlust von Daten, Gewinnen oder Boni oder etwas Ähnlichem durch Sie oder zu einer
+                Beschädigung Ihrer Computerausrüstung oder Software oder Ihres mobilen Geräts führen, sind wir Ihnen
+                gegenüber in keiner Weise haftbar und wir behalten uns das Recht vor, alle fraglichen RVG-Spiele für
+                ungültig zu erklären, alle Zahlungen für ungültig zu erklären, alle Boni für ungültig zu erklären und
+                alle anderen Maßnahmen zu ergreifen, um solche Fehler zu korrigieren, mit der Ausnahme, dass wir nicht
+                verpflichtet sind, ein Backup-Netzwerk und/oder -Systeme oder ähnliche Dienste bereitzustellen.</p>
+
+            <p class="terms__paragraph">Im Falle von System- oder Kommunikationsfehlern, Bugs oder Viren im
+                Zusammenhang mit der Kontoabrechnung
+                oder anderen Elementen der Unternehmensdienste und/oder des interaktiven Systems, die dazu führen, dass
+                Sie Gewinne, Boni und/oder zusätzliche Gewinne aus solchen Gewinnen und/oder Boni, die Sie erhalten
+                haben, generieren, behalten wir uns das Recht vor, die Auswirkungen solcher Fehler, Bugs oder Viren zu
+                korrigieren, einschließlich und ohne Einschränkung, indem wir:</p>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full">(1) die Gewinne und/oder Boni und/oder jegliche zusätzlichen
+                    Gewinne, die aus solchen Gewinnen
+                    und/oder Boni generiert wurden, für ungültig erklären;</li>
+                <li class="terms__list-item w-full">(2) die Gewinne und/oder Boni und/oder jegliche zusätzlichen
+                    Gewinne, die aus solchen Gewinnen
+                    und/oder Boni generiert wurden, von Ihrem Spielerkonto abziehen; und/oder</li>
+                <li class="terms__list-item w-full">(3) die Gewinne und/oder Boni und/oder alle zusätzlichen Gewinne,
+                    die aus solchen Gewinnen und/oder
+                    Boni generiert wurden, mit dem Geld verrechnen, das Ihnen das Unternehmen schuldet.</li>
+            </ul>
+
+            <p class="terms__paragraph">Wir sind nicht haftbar für Handlungen oder Unterlassungen, die von Ihrem
+                Internetdienstanbieter, Ihrer
+                Mobiltelefonfirma oder anderen Dritten herrühren, mit denen Sie einen Vertrag eingegangen sind, um
+                Zugang zu dem Server zu erlangen, der die Dienstleistungen des Unternehmens hostet.</p>
+
+            <h4 class="terms__title text-2xl">11. Haftungsbeschränkungen</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">11.1</strong> Hiermit
+                    bestätigen Sie und stimmen zu, dass
+                    ein Wettergebnis den Verlust von
+                    Geld zur Folge haben kann, und dass jegliche Verluste, die aus Wetten, welche mit den
+                    Dienstleistungen des Unternehmens platziert wurden, in Ihrer eigenen Verantwortung liegen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">11.2</strong> Ihre
+                    Entscheidung, die Dienstleistungen des
+                    Unternehmens zu nutzen, liegt in
+                    Ihrem eigenen Ermessen und Risiko.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">11.3</strong> Wir haften nicht
+                    in vertraglicher,
+                    unerlaubter Handlung, Fahrlässigkeit oder
+                    in sonstiger Weise für Verluste oder Schäden, die sich aus oder in irgendeiner Weise im Zusammenhang
+                    mit Ihrer Nutzung der Unternehmensdienste ergeben, sei es direkt oder indirekt entstehen oder in
+                    Weise damit verbunden sind, einschließlich, aber nicht beschränkt auf Schadensersatz für
+                    Geschäftsverlust, entgangenen Gewinn, Störung des Geschäftsbetriebs, Verlust von
+                    Geschäftsinformationen oder sonstige Geldverluste oder Folgeschäden (selbst wenn wir durch Sie auf
+                    die Möglichkeit eines solchen Verlustes oder Schadens hingewiesen worden sind).</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">11.4</strong> Wir haften nicht
+                    in vertraglicher,
+                    unerlaubter Handlung, Fahrlässigkeit oder
+                    anderweitig haftbar für Verluste oder Schäden, die aus Ihrer Verwendung eines Links im Zusammenhang
+                    mit den Unternehmensdiensten herrühren oder in Verbindung stehen. Für den Inhalt jedweder verlinkten
+                    Seiten sind wir nicht verantwortlich.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">11.5</strong> Sie bestätigen,
+                    dass wir weder Ihnen noch
+                    Dritten gegenüber für eine
+                    Veränderung, vorübergehende Aussetzung oder Einstellung der Unternehmensdienste haftbar sind.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">11.6</strong> Ohne Abweichung
+                    von Abschnitt 10, stimmen
+                    Sie zu, dass, falls das interaktive
+                    System oder die Unternehmensdienste nicht ordnungsgemäß funktionieren, bedingt durch, aber nicht
+                    beschränkt auf, eine Verzögerung oder Unterbrechung des Betriebs oder der Übertragung, jedweder
+                    Verlust oder eine Beschädigung von Daten oder Kommunikation oder Leitungsfehlern, den Missbrauch der
+                    Unternehmensdienste oder deren Inhalten durch jedwede Person oder Fehlern oder Auslassungen im
+                    Inhalt oder irgendwelchen anderen Faktoren außerhalb unserer Kontrolle:
+                    <ul class="terms__list pl-5">
+                        <li class="terms__list-item w-full">a. Das Unternehmen ist nicht verantwortlich für jeglichen
+                            Verlust, einschließlich eines
+                            Verlusts von Gewinnen, die entstehen können, und</li>
+                        <li class="terms__list-item w-full">b. falls solche Fehler zu einem Anstieg der Gewinne, die
+                            Ihnen geschuldet oder gezahlt
+                            wurden, führt, haben Sie keinen Anspruch auf Gewinne im Rahmen einer solchen Erhöhung. Sie
+                            sind dazu verpflichtet, das Unternehmen über diesen Fehler unverzüglich zu informieren und
+                            etwaige Gewinne, die Ihrem Spielerkonto irrtümlicherweise gutgeschrieben worden sind, an das
+                            Unternehmen (wie vom Unternehmen angewiesen) zurückzuzahlen, oder das Unternehmen kann nach
+                            eigenem Ermessen einen Betrag in Höhe dieser Gewinne von Ihrem Spielerkonto abziehen oder
+                            diesen Betrag mit Geld verrechnen, das Ihnen das Unternehmen schuldet.</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">12. Fehlgeschlagene und abgebrochene Spiele, Fehler</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">12.1</strong> Im Falle einer
+                    Fehlfunktion des Systems sind
+                    alle Einsätze ungültig.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">12.2</strong> Für den Fall,
+                    dass ein Spiel gestartet
+                    wurde, aber aufgrund eines
+                    Systemfehlers fehlschlägt, wird Ihnen der gesetzte Betrag vom Unternehmen auf Ihr Spielerkonto
+                    rückerstattet, oder falls das Konto nicht mehr besteht, wird Ihnen der Betrag mittels vereinbarter
+                    Methode rückerstattet. Wenn Sie zum Zeitpunkt, als das Spiel fehlschlug, ein angesammeltes Guthaben
+                    hatten, wird der Geldwert des Guthabens Ihrem Spielerkonto gutgeschrieben, oder wenn das Konto nicht
+                    mehr besteht, wird Ihnen das Guthaben mittels vereinbarter Methode erstattet.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">12.3</strong> Wenn das
+                    Unternehmen Ihnen irrtümlicherweise
+                    Gewinne gutgeschrieben hat, die
+                    Ihnen nicht zustehen, sei es aufgrund eines technischen Fehlers, menschlichen Versagens oder eines
+                    Fehlers in der veröffentlichten Auszahlungstabelle oder in der Spielesoftware, oder eines sonstigen
+                    Fehlers, bleibt der Betrag Eigentum des Unternehmens und der Betrag wird von Ihrem Spielerkonto
+                    abgezogen. Wenn Sie Geld, das Ihnen nicht zusteht, abgehoben haben, bevor das Unternehmen den Fehler
+                    bemerkt, wird der Ihnen fälschlicherweise gutgeschriebene Betrag, unbeschadet sonstiger Rechte und
+                    Rechtsmittel, als Schulden Ihrerseits gegenüber dem Unternehmen angesehen. Falls Ihnen ein Betrag
+                    irrtümlich gutgeschrieben wurde, sind Sie verpflichtet, das Unternehmen unverzüglich per E-Mail zu
+                    verständigen.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">13. Haftungsfreistellung</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">13.1</strong> Sie erklären
+                    sich damit einverstanden, uns,
+                    unsere leitenden Angestellten,
+                    Geschäftsführer, Beschäftigte, Stellvertreter, Vertragspartner und Zulieferer in vollem Umfang zu
+                    entschädigen, schadensfrei zu halten und zu schützen vor allen und gegen alle Klagen, Haftungen,
+                    Schäden, Verlusten, Kosten und Auslagen, einschließlich Anwaltskosten, die aus einer Verletzung
+                    dieser Vereinbarung durch Sie entstehen, sowie allen anderen Haftungen, die aus Ihrer Nutzung der
+                    Unternehmensdienste herrühren oder der Nutzung durch irgendeine andere Person, die unter Verwendung
+                    Ihrer Nutzeridentifikation auf die Gesellschaft-Dienstleistungen zugreift, gleichgültig, ob eine
+                    solche Nutzung mit oder ohne Ihr Wissen und/oder ihre ausdrückliche Erlaubnis stattfindet.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">13.2</strong> Zusätzlich zu
+                    allen anderen verfügbaren
+                    Rechtsmitteln gilt: Falls Sie eine der
+                    allgemeinen Geschäftsbedingungen dieser Vereinbarung verletzen oder für das Unternehmen begründete
+                    Verdacht besteht, dass Sie die allgemeinen Geschäftsbedingungen dieser Vereinbarung verletzt haben,
+                    können zusätzlich zu allen anderen dem Unternehmen zur Verfügung stehenden Rechtsmitteln, Ihre
+                    Gewinne nach dem Ermessen des Unternehmens verfallen, und das Unternehmen kann jedes positive
+                    Guthaben, das dann auf Ihrem Spielerkonto vorhanden ist, wegen jedweder Schäden oder sonstiger
+                    Beträge einbehalten, die Sie dem Unternehmen zum Abschluss der Ermittlungen und/oder zum Abschluss
+                    eines Gerichtsverfahrens schulden. Die Nichterfüllung dieser Vereinbarung, kann zudem zur
+                    Disqualifikation, der Schließung des Spielerkontos und/oder der Einleitung rechtlicher Schritte
+                    gegen Sie führen.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">14. Änderungen der Vereinbarung</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">14.1</strong> Wir behalten uns
+                    das Recht vor, diese
+                    Nutzungsbedingungen, Spielregeln,
+                    Bonusbedingungen und Auszahlungsrichtlinien jederzeit zu ändern. Daher bitten wir Sie, diese Seite
+                    regelmäßig aufzurufen und sich über etwaige Änderungen dieser Geschäftsbedingungen zu informieren.
+                    Sie werden von uns im Vorfeld über Ihr Konto informiert, wenn umfangreiche Änderungen dieser
+                    Nutzungsbedingungen (und aller damit verbundenen Bedingungen) vorgenommen werden und/oder wir senden
+                    Ihnen eine E-Mail bezüglich dieser Änderungen an die mit Ihrem Konto verknüpfte E-Mail-Adresse.
+                    Umfangreiche Änderungen treten sieben (7) Tage nach Nutzung der oben genannten Informationswege in
+                    Kraft. Alle anderen Änderungen dieser Nutzungsbedingungen gelten ab dem angegebenen letzten
+                    Überarbeitungsdatum und Ihre fortwährende Nutzung unserer Dienste nach dem letzten
+                    Überarbeitungsdatum impliziert Ihre Annahme der Änderungen sowie Ihr Einverständnis zur Bindung an
+                    selbige.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">14.2</strong> Wenn Sie mit
+                    Änderungen dieser Vereinbarung
+                    und/oder der
+                    Datenschutzrichtlinien, der Spielregeln, der Bonusbedingungen und der Auszahlungsrichtlinien nicht
+                    übereinstimmen, so müssen Sie umgehend alle Aktivitäten auf Ihrem Spielerkonto und Ihre Nutzung der
+                    Dienste des Unternehmens einstellen, Ihr Konto schließen und Ihre Abmeldung von allen Schriftverkehr
+                    zu den Diensten des Unternehmens beantragen.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">15. Chat-Funktion</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">15.1</strong> Als Bestandteil
+                    Ihrer Nutzung der
+                    Unternehmensdienste stellen wir Ihnen eine
+                    Chat-Funktion bereit, die moderiert und kontrolliert wird. Wir behalten uns das Recht vor, den Chat
+                    zu überprüfen und Aufzeichnungen aller in einer solchen Einrichtung gemachten Äußerungen
+                    aufzubewahren. Ihre Nutzung der Chat-Funktion dient der Unterhaltung und der Geselligkeit und
+                    unterliegt den folgenden Regeln:
+                    <ul class="terms__list pl-5">
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">15.1.1</strong> Sie
+                            dürfen keine Äußerungen
+                            machen, die sexuell anzüglich oder grob
+                            beleidigend sind, einschließlich fanatischer, rassistischer, hasserfüllter und obszöner
+                            Äußerungen;</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">15.1.2</strong> Sie
+                            dürfen keine Äußerungen
+                            machen, die gegenüber den Betreibern des
+                            Unternehmens ausfallend, verleumderisch, belästigend oder beleidigend sind;</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">15.1.3</strong> Sie
+                            dürfen keine Äußerungen
+                            machen, die andere Internetunternehmen
+                            bewerben, begünstigen oder sich in sonst irgendeiner Weise auf diese beziehen.</li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">15.1.4</strong> Sie
+                            dürfen keine unwahren und/oder
+                            boshaften und/oder schädigenden
+                            Äußerungen über das Unternehmen machen, die die Dienstleistungen des Unternehmens oder
+                            irgendwelche andere Internetseite(n), die in Verbindung zum Unternehmen stehen, betreffen.
+                        </li>
+                        <li class="terms__list-item w-full"><strong class="terms__text-highlight">15.1.5</strong> Sie
+                            dürfen nicht über den Chat
+                            oder irgendwelche separate Chat-Räume
+                            Absprachen treffen.</li>
+                    </ul>
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">15.2</strong> Sollten Sie eine
+                    der obigen Vorschriften in
+                    Bezug auf die Chat-Funktion
+                    verletzen, so hat das Unternehmen das Recht, Ihr Spielerkonto unverzüglich zu schließen. Bei einer
+                    solchen Schließung erstattet das Unternehmen Ihnen sämtliche Gelder, die sich auf Ihrem Spielerkonto
+                    befinden, jedoch nur oberhalb solcher Beträge, die uns (wenn überhaupt) zu diesem Zeitpunkt
+                    geschuldet werden. Die Chat-Funktion kann vom Unternehmen deaktiviert werden, wenn sie missbraucht
+                    wird.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">16. Sonstige Bestimmungen</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.1</strong> Bevor ein Gewinn
+                    für ein gewonnenes
+                    RVG-Spiel ausgezahlt wird, muss er gemäß
+                    dieser Vereinbarung und den Regeln und Abläufen, die vom Unternehmen aufgestellt wurden, für gültig
+                    erklärt werden.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.2</strong> Wir können nach
+                    eigenem Ermessen einer
+                    Person verweigern, ein Spielerkonto zu
+                    eröffnen oder anzubieten und wir können einen Einsatz begrenzen oder ablehnen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.3</strong> Durch
+                    Unterzeichnung dieser Vereinbarung
+                    erklären Sie sich damit
+                    einverstanden, Mitteilungen und Werbung bezüglich der Dienstleistungen und Produkte, auch per E-Mail
+                    und SMS, vom Unternehmen zu erhalten.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.4</strong> Wir behalten uns
+                    das Recht vor, ein
+                    RVG-Spiel, das durch die Dienstleistungen
+                    des Unternehmens genutzt wird, ohne vorherige Benachrichtigung unserer Spieler und mit sofortiger
+                    Wirkung zu sperren, zu ändern, zu modifizieren, hinzuzufügen oder zu entfernen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.5</strong> Wir behalten uns
+                    das Recht vor, von Zeit zu
+                    Zeit Boni und/oder Werbeaktionen
+                    sowie Sonderangebote anzubieten, jedes dieser Angebote unterliegt seinen eigenen Regeln und
+                    Bedingungen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.6</strong> Sie stimmen zu,
+                    dass wir diese Vereinbarung
+                    nach eigenem Ermessen, nachdem wir
+                    Sie vorher davon benachrichtigt haben, zur Gänze oder teilweise an eine Drittpartei oder Person
+                    übertragen dürfen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.7</strong> Es ist Ihnen
+                    bekannt, dass Sie elektronische
+                    Mitteilungen von uns über die
+                    Unternehmensdienste und/oder E-Mail erhalten.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.8</strong> Die
+                    Vollziehbarkeit und Gültigkeit eines
+                    Teils dieser Vereinbarung soll die
+                    Gültigkeit und Vollziehbarkeit des Rests dieser Vereinbarung nicht berühren.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.9</strong> Diese
+                    Vereinbarung enthält die gesamte
+                    Vereinbarung zwischen Ihnen und uns in
+                    Dienstleistungen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.10</strong> Diese
+                    Vereinbarung wurde in englischer
+                    Sprache verfasst. Im Fall irgendeiner
+                    Abweichung zwischen den Bedeutungen einer übersetzten Fassung dieser Vereinbarung und der Fassung in
+                    englischer Sprache, soll die Bedeutung der Fassung in englischer Sprache maßgebend sein.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.11</strong> Eine
+                    Verzichtserklärung unsererseits in
+                    Bezug auf jedwede Bestimmungen dieser
+                    Vereinbarung darf nicht als Verzichtserklärung in Bezug auf eine vorherige oder nachfolgende
+                    Verletzung einer der Bedingungen dieser Vereinbarung gedeutet werden.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.12</strong> Sofern nicht
+                    ausdrücklich anders angegeben,
+                    begründet oder gewährt diese
+                    Vereinbarung keine Rechte oder sonstige Vorteile für Drittpersonen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">16.13</strong> Nichts in
+                    dieser Vereinbarung darf
+                    dahingehend gedeutet werden, dass zwischen
+                    Ihnen und uns ein Vertretungsverhältnis, eine Personengesellschaft, ein Treuhandmodell,
+                    treuhändisches Rechtsverhältnis oder irgendeine andere Form eines Gemeinschaftsunternehmens
+                    geschaffen wird.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">17. Anwendbares Recht</h4>
+
+            <p class="terms__paragraph">Für diese Vereinbarung unterliegt den Gesetzen Maltas (es sei denn, Sie sind
+                in Großbritannien wohnhaft)
+                und sie ist in Übereinstimmung mit diesem zu interpretieren; und sind unwiderruflich zu unseren Gunsten
+                der ausschließlichen Rechtssprechung der maltesischen Gerichte, um jedwede Rechtsstreitigkeiten
+                (einschließlich Klagen auf Ausgleichszahlungen und Gegenklagen) zu klären, die in Zusammenhang mit der
+                Schaffung, Gültigkeit, Wirkung, Interpretation und Durchführung dieser Vereinbarung entstehen oder durch
+                die rechtlichen Beziehungen, die durch die Vereinbarung aufgestellt werden oder die anderweitig in
+                Zusammenhang mit dieser Vereinbarung auftreten.</p>
+
+            <p class="terms__paragraph">Diese Vereinbarung wurde am 23.1.2019 aktualisiert.<br>
+                Version 250</p>
+
+            <p class="terms__paragraph"><strong class="terms__text-highlight">BITTE DRUCKEN SIE EINE KOPIE DIESER VEREINBARUNG AUS UND BEWAHREN SIE SIE IN
+                IHREN UNTERLAGEN AUF.</strong></p>
+
+            <h4 class="terms__title text-2xl">18. ALLGEMEINE SPORTWETTENBEDINGUNGEN</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.1</strong> Diese speziellen
+                    Wettbedingungen gehen Hand
+                    in Hand mit unseren allgemeinen
+                    Geschäftsbedingungen, denen sie angehören. Bevor Sie ein Konto eröffnen können, müssen Sie sich mit
+                    diesen Wettbedingungen einverstanden erklären. Alle großgeschriebenen Begriffe in diesem Dokument,
+                    die nicht weiter definiert sind, leiten ihre Bedeutung aus unseren allgemeinen Geschäftsbedingungen
+                    ab.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.2</strong> Der
+                    Mindesteinsatz für eine Wette beträgt
+                    0,10 €/£. Der Maximaleinsatz
+                    variiert je nach Sportart, Liga und Wette.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.3</strong> Wir behalten uns
+                    das Recht vor, eine Wette
+                    in ihrer Gesamtheit oder teileweise
+                    aus beliebigen Gründen und nach eigenem Ermessen abzulehnen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.4</strong> Wir nehmen
+                    Wetten online an. Wetten, die
+                    anderweitig platziert werden (E-Mail,
+                    Telefon, Fax etc.) sind ungültig, unabhängig davon, ob sie gewinnen oder verlieren.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.5</strong> Wir behalten uns
+                    das Recht vor, vor
+                    Spielstart Wetten oder Teile von Wetten
+                    abzulehnen und nicht eindeutige Wetten für ungültig zu erklären.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.6</strong> Nachdem Wetten
+                    platziert und angenommen
+                    wurden, können Kunden sie nicht mehr
+                    zurückziehen oder abändern.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.7</strong> Wetten werden
+                    bis zur angegebenen Startzeit
+                    angenommen. Wird versehentlich
+                    eine Wette angenommen, die eine bereits begonnene Veranstaltung enthält, so ist sie ungültig. Davon
+                    ausgenommen sind Livewetten.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.8</strong> Unabhängig
+                    davon, welches Quotenformat Sie
+                    für sich selbst in Ihrem
+                    Kundenkonto ausgewählt haben, werden alle Wetten nach dem amerikanischen Quotenformat abgerechnet.
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.9</strong> In Fällen, wo
+                    wir Grund zur Annahme haben,
+                    dass eine Wette nach Bekanntwerden
+                    des Ergebnisses oder nach Erreichen eines spielrelevanten Vorteils für ein Team oder einen Spieler
+                    platziert wurde, behalten wir uns das Recht vor, diese Wette für ungültig zu erklären.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.10</strong> Wir behalten
+                    uns das Recht vor, Wetten von
+                    Kunden für ungültig zu erklären,
+                    die Geld auf ein Event setzen, zu dem sie eine persönliche Verbindung haben.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.11</strong> Wir behalten
+                    uns das Recht vor,
+                    Auszahlungen zurückzubehalten oder Wetten für
+                    ungültig zu erklären, wenn es Grund zur Annahme gibt, dass die Integrität der Veranstaltung
+                    fragwürdig ist oder Spielmanipulation vorliegt.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.12</strong> Für den Fall,
+                    dass eine Veranstaltung
+                    abgesagt wird, werden alle
+                    diesbezüglichen Wetten automatisch ungültig und zurückerstattet.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.13</strong> Wird ein Spiel
+                    aufgrund einer Verletzung,
+                    schlechtem Wetter, Unruhen etc.
+                    abgebrochen, so sind alle Wetten gültig, die bis zum Zeitpunkt des Spielabbruchs abgerechnet worden
+                    sind.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.14</strong> Wir übernehmen
+                    keine Haftung für
+                    offensichtliche Preisfehler, die durch
+                    Tippfehler oder offensichtliche Fehler durch Menschenhand entstanden sind. In diesen Fällen sind
+                    alle Wetten ungültig.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.15</strong> Mehrere Wetten,
+                    die verschiedene Märkte für
+                    dasselbe Event abdecken, werden
+                    nicht angenommen, wenn das Ergebnis einer Wette das Ergebnis der anderen beeinflusst oder umgekehrt.
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.16</strong> Wir bieten
+                    Livewetten für eine Vielzahl
+                    internationaler Sportevents an, sind
+                    jedoch nicht für Fehler bei Angaben wie Zeitverzögerungen verantwortlich.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.17</strong> Das offizielle
+                    Ergebnis ist die finale
+                    Grundlage für die Abrechnung von
+                    Wetten.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.18</strong> Gewinne werden
+                    dem Spieler nach Bestätigung
+                    des offiziellen Endergebnisses
+                    auf seinem Konto gutgeschrieben.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.19</strong> Wir behalten
+                    uns das Recht vor, alle oder
+                    alle Wetten zu annulieren, die von
+                    Personen oder Personengruppen getätigt werden, die versuchen, uns zu betrügen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">18.20</strong> Wir behalten
+                    das Recht vor, Wetten für
+                    ungültig zu erklären, die angenommen
+                    wurden, obwohl das Spielerkonto nicht genug Guthaben zur Deckung der Wette aufgewiesen hat.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">19. EINSCHRÄNKUNGEN IHRER GEWINNE AUS SPORTWETTEN</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">19.1</strong> Gemäß Abschnitt
+                    20.0 gilt Ihr Maximalgewinn
+                    aus Sportwetten abzüglich des von
+                    Ihnen platzierten Einsatzes.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">19.2</strong> Gemäß Abschnitt
+                    20.5. ist der Ihnen maximal
+                    auszahlbare Gewinnbetrag aus
+                    Wetten bei unseren Sportprodukten und -diensten € 90.000 (neunzigtausend Euro).</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">19.3</strong> Gemäß Abschnitt
+                    20.5 ist der Ihnen maximal
+                    auszahlbare Gewinnbetrag pro
+                    Kalendermonat aus Wetten bei unseren Sportprodukten und -diensten € 90.000 (neunzigtausend Euro).
+                </li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">19.4</strong> Unabhängig der
+                    Abschnitte 20.2 and 20.3,
+                    behalten wir uns das Recht vor,
+                    sämtliche Wetten abzulehnen, wenn Gewinne daraus den Maximalgewinn pro Wette und/oder den
+                    Maximalgewinn pro Monat übersteigen.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">19.5</strong> Wenn wir Grund
+                    zur Annahme haben, dass Sie
+                    mit einer Gruppe von Spielern
+                    gemeinsam Wetten auf unsere Sportprodukte und -dienste platzieren, die die gleichen oder miteinander
+                    verbundene Tipps auf bestimmte Events beinhalten, so haben wir das Recht, den Maximalgewinn auf den
+                    Gesamtwert aller Gewinne aus den betroffenen Wetten anzuwenden.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">19.6</strong> Wenn Sie mehrere
+                    identische Wetten (Einzel-
+                    oder Kombiwetten) platziert haben
+                    und die Gewinne den Maximalgewinn pro Monat übersteigen, so haben wir das Recht, Ihre gespielten
+                    Einsätze zu reduzieren.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">19.7</strong> Wenn Sie eine
+                    Wette auf eine Sportart, die
+                    von einem Verband aus Teil 3
+                    Formular 6 des Gambling Acts 2005 kontrolliert wird, platziert haben, dann darf für die Gültigkeit
+                    Ihrer Wette durch uns keine Verletzung der geltenden Regeln vorliegen.</li>
+            </ul>
+
+            <h4 class="terms__title text-2xl">20. ZUSÄTZLICHE VORSCHRIFTEN ZUM THEMA BETRUG UND
+                ZUSAMMENSPIEL SPEZIELL IM SPORTWETTENBEREICH</h4>
+
+            <ul class="terms__list pl-5">
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">20.1.</strong> Eine Anzahl
+                    Wetten kann als eine einzige
+                    gewertet werden, wenn der Spieler
+                    mehrere Duplikate derselben Wette spielt. In diesem Fall werden alle Wetten außer der ersten
+                    angenommenen für ungültig erklärt. Eine Anzahl Wetten, die dieselbe Einzelauswahl beinhalten, können
+                    als eine einzige gewertet werden. In diesem Fall werden alle Wetten außer der ersten angenommenen
+                    für ungültig erklärt. Beispiel: Eine bestimmte Auswahl findet sich wiederholt in mehreren Wetten mit
+                    Tipps auf andere niedrige Quoten wieder.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">20.2.</strong> Gibt es Grund
+                    zur Annahme, dass eine Reihe
+                    von Wetten mit derselben (oder
+                    einer ähnlichen) Auswahl von oder für dieselbe Person oder eine Gruppe von Personen platziert wurde,
+                    so behalten wir uns das Recht vor, Wetten für ungültig zu erklären und die betreffenden Konten zu
+                    sperren. Dies gilt sowohl für abgerechnete als auch für offene Wetten.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">20.3.</strong> Wenn Sie in
+                    einem professionellen
+                    Zusammenschluss oder in einer Partnerschaft
+                    mit anderen Kunden als ein Club oder eine Gruppe gespielt haben, oder Wetten zusammen mit anderen
+                    Kunden nach einem gezielten Muster und mit denselben (oder ähnlichen) Auswahlen platziert haben, so
+                    behalten wir uns das Recht vor, nach eigenem Ermessen die Maximalauszahlung für den Gesamtbetrag
+                    solcher Wetten auf den Maximalgewinn pro Monat pro Spieler (wie in Abschnitt 20 ausgeführt)
+                    einzuschränken. SkillOn Net International LTD ist lediglich für den individuellen Einzelgebrauch
+                    zu reinen Unterhaltungszwecken verfügbar.</li>
+                <li class="terms__list-item w-full"><strong class="terms__text-highlight">20.4.</strong> Pro Person ist
+                    nur ein Konto zulässig. Alle
+                    Folgekonten, die unter derselben
+                    Adresse/Personendaten/IP-Adresse eröffnet werden und nachweisbar bereits bestehenden Konten
+                    zuzuordnen sind, werden augenblicklich geschlossen und sämtliche Wetten werden nach unserem eigenen
+                    Ermessen für ungültig erklärt. Wir behalten uns das Recht vor, sämtliche Gewinne zurückzuverlangen,
+                    die unter diesen Bedingungen erzielt wurden und behalten uns darüber hinaus das Recht vor, Ihr
+                    gesamtes Guthaben oder Teile davon einzubehalten und/oder Einzahlungen auf Ihr Konto, Auszahlungen
+                    sowie Boni und Gewinne, die unter diesen Bedingungen erzielt wurden, sicherzustellen.</li>
+            </ul>
+
+            <p class="terms__paragraph"><strong class="terms__text-highlight">BITTE DRUCKEN SIE EINE KOPIE DIESER VEREINBARUNG AUS UND BEWAHREN SIE DIESE IN
+                IHREN UNTERLAGEN AUF.</strong></p>
+
+            <p class="terms__paragraph">Version 259</p>
+
+            <p class="terms__paragraph">Aktualisiert am 8.10.2025.</p>
+        </div>
+    </div>
+</main>
+
+<footer class="footer bg-slate-900 border-t border-amber-600/20">
+    <div
+            class="footer__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto py-12 flex flex-col items-center gap-6">
+        <div class="footer__legal-wrapper text-sm text-slate-300 uppercase font-semibold flex items-center gap-3 flex-wrap justify-center">
+            <a href="../privacy_policy" class="footer__legal-link hover:text-amber-500 transition-colors">Datenschutzrichtlinie</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../terms_and_conditions" class="footer__legal-link hover:text-amber-500 transition-colors">AGB</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../responsible_gaming" class="footer__legal-link hover:text-amber-500 transition-colors">Verantwortungsvolles Spielen</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../about_us" class="footer__legal-link hover:text-amber-500 transition-colors">Über uns</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../contact_us" class="footer__legal-link hover:text-amber-500 transition-colors">Kontaktieren Sie uns</a>
+        </div>
+
+        <div class="footer__organization-wrapper flex items-center justify-center w-full gap-6 max-md:flex-wrap">
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gambleaware.org/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/gambleaware.png"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gamcare.org">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/gamcare.png"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://wirtschaftsrat.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/wirtshaftsrat.png"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.check-dein-spiel.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/checkdeinspiel.svg"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.spielsucht-therapie.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/spielsucht.png"
+                     alt="organization">
+            </a>
+
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gluecksspiel-behoerde.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/lizenz.png"
+                     alt="organization">
+            </a>
+
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.bzga.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/bzga.png" alt="organization">
+            </a>
+        </div>
+
+        <span class="footer__copyright text-slate-400 text-xs text-center font-medium">Alle Rechte vorbehalten © 2025</span>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Alle Rechte vorbehalten. Die Spiele auf dieser Website werden von SkillOn Net Limited betrieben, einem unter der Gesetzgebung von Malta registrierten Unternehmen mit Sitz in Office 1/5297, Level G, Quantum House, 75, Abate Rigord Street, Malta. SkillOn Net Limited ist ein behördlich zugelassener Veranstalter von virtuellen Automatenspielen. Das Angebot erfolgt unter der Aufsicht der Gemeinsamen Glücksspielbehörde der Länder (GGL).
+        </p>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Wenn Spielen zum Problem wird, sind wir für Sie cA Hilfe unter buwei.de oder 0800 6552255 /
+            DPO@skillonnet.com.
+            Spielteilnahme ab 18 Jahren.
+        </p>
+    </div>
+</footer>
+
+<!-- Scroll to Top Button -->
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+        class="scroll-top-btn btn-primary w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-all"
+        id="scrollTopBtn">
+    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 15l7-7 7 7"></path>
+    </svg>
+</button>
+
+<script>
+    // Scroll to top button visibility
+    window.addEventListener('scroll', function() {
+        const scrollBtn = document.getElementById('scrollTopBtn');
+        if (window.pageYOffset > 300) {
+            scrollBtn.classList.add('visible');
+        } else {
+            scrollBtn.classList.remove('visible');
+        }
+    });
+</script>
+</body>
+
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über uns</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet">
+
+    <style>
+        :root {
+            --var-fs: 1vw;
+            font-size: var(--var-fs);
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        @media screen and (max-width: 1280px) {
+            :root {
+                --var-fs: 1.5vw;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            :root {
+                --var-fs: 2vw;
+            }
+        }
+
+        @media screen and (max-width: 640px) {
+            :root {
+                --var-fs: 2.75vw;
+            }
+        }
+
+        /* Modern Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-slide-in {
+            animation: slideIn 0.6s ease-out forwards;
+        }
+
+        /* Gradient Backgrounds */
+        .gradient-primary {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+
+        .gradient-accent {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+        }
+
+        /* Modern Card Styles */
+        .modern-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.98) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(217, 119, 6, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .modern-card:hover {
+            border-color: rgba(217, 119, 6, 0.3);
+            box-shadow: 0 20px 40px rgba(217, 119, 6, 0.15);
+        }
+
+        /* Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(217, 119, 6, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1e293b;
+            border: 2px solid rgba(217, 119, 6, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            color: white;
+            border-color: transparent;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(217, 119, 6, 0.3);
+        }
+
+        /* Text Glow Effect */
+        .text-glow {
+            text-shadow: 0 0 20px rgba(217, 119, 6, 0.5);
+        }
+
+        /* Section Divider */
+        .section-divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #d97706, transparent);
+            margin: 1.5rem 0;
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Content Section Animation */
+        .content-section {
+            opacity: 0;
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .content-section:nth-child(odd) {
+            animation-delay: 0.1s;
+        }
+
+        .content-section:nth-child(even) {
+            animation-delay: 0.2s;
+        }
+    </style>
+</head>
+
+<body class="document_body gradient-primary min-h-screen">
+<header class="header bg-slate-900/95 backdrop-blur-md border-b border-amber-600/20 py-6 flex justify-center fixed w-full top-0 left-0 z-50 shadow-xl">
+    <div class="header__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto flex items-center justify-between">
+        <h1 class="header__title text-3xl text-white uppercase font-black max-md:text-2xl text-glow animate-slide-in">
+            Über uns
+        </h1>
+
+        <a class="btn-secondary block py-3 px-6 font-black uppercase rounded-xl shadow-lg hover:shadow-xl transition-all"
+           href="../">
+            zurück zur Homepage
+        </a>
+    </div>
+</header>
+
+<main class="about pt-32 pb-16">
+    <div class="about__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto">
+        <div class="modern-card rounded-2xl shadow-2xl px-12 py-12 max-md:px-6 max-md:py-8 flex flex-col gap-8 animate-fade-in">
+
+            <div class="content-section">
+                <h4 class="about__title text-2xl uppercase font-black text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Faires Spiel
+                </h4>
+                <div class="section-divider"></div>
+                <p class="about__paragraph text-slate-700 leading-relaxed text-lg">
+                    Bei <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> verpflichten wir uns Ihnen zu jeder Zeit ein faires Spiel zu bieten.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="about__title text-2xl uppercase font-black text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Sicherheit und Datenschutz
+                </h4>
+                <div class="section-divider"></div>
+                <p class="about__paragraph text-slate-700 leading-relaxed text-lg">
+                    <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> verwendet die neueste „128-bit Secure Socket Layer (SSL)" Verschlüsselungstechnologie, um zu gewährleisten, dass Daten sicher über das Internet zu unserem sicheren Server übertragen werden, der durch die neueste „Firewall" (Zugangsschutzsystem) geschützt ist.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="about__title text-2xl uppercase font-black text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Zahlungsabwicklung
+                </h4>
+                <div class="section-divider"></div>
+                <p class="about__paragraph text-slate-700 leading-relaxed text-lg">
+                    Bei <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> wollen wir, dass Sie sich zu jeder Zeit sorgenfrei amüsieren. Deswegen bieten wir eine Auswahl an Einzahlungsmöglichkeiten und schnellen Auszahlungen an, die alle benutzerfreundlich und sicher sind. Alle unsere Kreditkartentransaktionen werden durch <strong class="about__text-highlight text-amber-600 font-bold">SkillOn Net Limited</strong> durchgeführt, die ihren Sitz in Malta hat. <strong class="about__text-highlight text-amber-600 font-bold">SkillOn Net Limited</strong> bietet <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> die besten und sichersten Transaktionen an.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="about__title text-2xl uppercase font-black text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Spielsuchtprävention & Glückspiel bei Minderjährigen
+                </h4>
+                <div class="section-divider"></div>
+                <p class="about__paragraph text-slate-700 leading-relaxed text-lg mb-4">
+                    Wir ermutigen Sie bei <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> <strong class="about__text-highlight text-amber-600 font-bold">VERANTWORTUNGSBEWUSST ZU SPIELEN</strong>. Wenn Sie an Spielsucht leiden, wenden Sie sich bitte an professionelle Hilfe. Finden Sie Ihre örtliche Filiale der anonymen Spieler unter <a href="http://www.gamblersanonymous.org" class="text-amber-600 hover:text-amber-700 underline decoration-amber-600/30 hover:decoration-amber-700 transition-colors font-semibold">www.gamblersanonymous.org</a>
+                </p>
+
+                <div class="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-xl">
+                    <p class="about__paragraph text-slate-800 leading-relaxed text-lg">
+                        <strong class="about__text-highlight text-amber-600 font-bold">Zu Ihrer Information:</strong> Für jeden unter 18 Jahren ist es illegal bei <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> ein Konto zu eröffnen oder zu spielen.
+                    </p>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h4 class="about__title text-2xl uppercase font-black text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Herausragender Kundenservice
+                </h4>
+                <div class="section-divider"></div>
+                <p class="about__paragraph text-slate-700 leading-relaxed text-lg">
+                    <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> ist sehr engagiert, sich um Ihre Interessen zu kümmern. Wir bieten Ihnen einen professionellen Kundenservice, der ihnen 7 Tage die Woche 24 Stunden lang für Sie da ist. Bitte zögern Sie nicht, das <strong class="about__text-highlight text-amber-600 font-bold">Casinoplatform</strong> Team zu kontaktieren. Klicken Sie einfach <a href="#" class="text-amber-600 hover:text-amber-700 underline decoration-amber-600/30 hover:decoration-amber-700 transition-colors font-semibold">Kontakt</a>
+                </p>
+            </div>
+
+            <!-- Contact CTA Section -->
+            <div class="mt-8 bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl p-8 text-center">
+                <h3 class="text-2xl font-black text-white mb-4 text-glow">Haben Sie Fragen?</h3>
+                <p class="text-slate-300 mb-6">Unser Team steht Ihnen rund um die Uhr zur Verfügung</p>
+                <a href="../contact_us" class="btn-primary inline-block py-3 px-8 font-black uppercase rounded-xl shadow-xl">
+                    Kontaktieren Sie uns
+                </a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer bg-slate-900 border-t border-amber-600/20">
+    <div class="footer__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto py-12 flex flex-col items-center gap-6">
+        <div class="footer__legal-wrapper text-sm text-slate-300 uppercase font-semibold flex items-center gap-3 flex-wrap justify-center">
+            <a href="../privacy_policy" class="footer__legal-link hover:text-amber-500 transition-colors">Datenschutzrichtlinie</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../terms_and_conditions" class="footer__legal-link hover:text-amber-500 transition-colors">AGB</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../responsible_gaming" class="footer__legal-link hover:text-amber-500 transition-colors">Verantwortungsvolles Spielen</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../about_us" class="footer__legal-link hover:text-amber-500 transition-colors">Über uns</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../contact_us" class="footer__legal-link hover:text-amber-500 transition-colors">Kontaktieren Sie uns</a>
+        </div>
+
+        <div class="footer__organization-wrapper flex items-center justify-center w-full gap-6 max-md:flex-wrap">
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gambleaware.org/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/gambleaware.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gamcare.org">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/gamcare.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://wirtschaftsrat.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/wirtshaftsrat.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.check-dein-spiel.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/checkdeinspiel.svg" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.spielsucht-therapie.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/spielsucht.png" alt="organization">
+            </a>
+
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gluecksspiel-behoerde.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/lizenz.png" alt="organization">
+            </a>
+
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.bzga.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/bzga.png" alt="organization">
+            </a>
+        </div>
+
+        <span class="footer__copyright text-slate-400 text-xs text-center font-medium">Alle Rechte vorbehalten © 2025</span>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Alle Rechte vorbehalten. Die Spiele auf dieser Website werden von SkillOn Net Limited betrieben, einem unter der Gesetzgebung von Malta registrierten Unternehmen mit Sitz in Office 1/5297, Level G, Quantum House, 75, Abate Rigord Street, Malta. SkillOn Net Limited ist ein behördlich zugelassener Veranstalter von virtuellen Automatenspielen. Das Angebot erfolgt unter der Aufsicht der Gemeinsamen Glücksspielbehörde der Länder (GGL).
+        </p>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Wenn Spielen zum Problem wird, sind wir für Sie cA Hilfe unter buwei.de oder 0800 6552255 / DPO@skillonnet.com. Spielteilnahme ab 18 Jahren.
+        </p>
+    </div>
+</footer>
+</body>
+
+</html>

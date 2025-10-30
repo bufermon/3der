@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spielsuchtprävention</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet">
+
+    <style>
+        :root {
+            --var-fs: 1vw;
+            font-size: var(--var-fs);
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        @media screen and (max-width: 1280px) {
+            :root {
+                --var-fs: 1.5vw;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            :root {
+                --var-fs: 2vw;
+            }
+        }
+
+        @media screen and (max-width: 640px) {
+            :root {
+                --var-fs: 2.75vw;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-slide-in {
+            animation: slideIn 0.6s ease-out forwards;
+        }
+
+        .gradient-primary {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+
+        .gradient-accent {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+        }
+
+        .modern-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.98) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(217, 119, 6, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1e293b;
+            border: 2px solid rgba(217, 119, 6, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            color: white;
+            border-color: transparent;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(217, 119, 6, 0.3);
+        }
+
+        .text-glow {
+            text-shadow: 0 0 20px rgba(217, 119, 6, 0.5);
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d97706, transparent);
+            margin: 1rem 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .content-section {
+            opacity: 0;
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        .modern-list li {
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .modern-list li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #d97706;
+            font-weight: bold;
+        }
+
+        .numbered-list {
+            counter-reset: item;
+            list-style: none;
+        }
+
+        .numbered-list li {
+            counter-increment: item;
+            position: relative;
+            padding-left: 2.5rem;
+        }
+
+        .numbered-list li::before {
+            content: counter(item) ".";
+            position: absolute;
+            left: 0;
+            color: #d97706;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+
+<body class="document_body gradient-primary min-h-screen">
+<header class="header bg-slate-900/95 backdrop-blur-md border-b border-amber-600/20 py-6 flex justify-center fixed w-full top-0 left-0 z-50 shadow-xl">
+    <div class="header__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto flex items-center justify-between">
+        <h1 class="header__title text-3xl text-white uppercase font-black max-md:text-2xl text-glow animate-slide-in">
+            SPIELSUCHTPRÄVENTION
+        </h1>
+        <a class="btn-secondary block py-3 px-6 font-black uppercase rounded-xl shadow-lg hover:shadow-xl transition-all" href="../">zurück zur Homepage</a>
+    </div>
+</header>
+
+<main class="responsible pt-32 pb-16">
+    <div class="responsible__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto">
+        <div class="modern-card rounded-2xl shadow-2xl px-12 py-12 max-md:px-6 max-md:py-8 flex flex-col gap-6 animate-fade-in">
+
+            <div class="content-section">
+                <h4 class="responsible__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Richtlinie für verantwortungsvolles Spiel beim Spielen in Deutschland
+                </h4>
+                <div class="section-divider"></div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wir nehmen verantwortungsvolles Spielen sehr ernst und sind bestrebt, allen unseren Spielern einen verantwortungsvollen Spiele-Dienst zu bieten. Wir möchten Sie dazu ermutigen, verantwortungsbewusst zu spielen.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wir halten es für wichtig, dass die Wett-Erfahrung unserer Spieler positiv ist. In Zusammenarbeit mit Aufsichtsbehörden und Glücksspielorganisationen bieten wir eine Vielzahl von Kontrollmöglichkeiten, mit denen Sie verantwortungsbewusst spielen können.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Die Bereitstellung von Hilfsmitteln zur Kontrolle des Glücksspiels ist etwas, dem wir uns verpflichtet fühlen, und Spieler, die befürchten, dass sie es absichtlich vermeiden könnten, sollten sich von einer verantwortungsvollen Glücksspielstiftung wie <a href="https://www.gluecksspielsucht.de" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">gluecksspielsucht.de</a>, <a href="https://www.spielsucht-forum.de" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">spielsucht-forum.de</a>, <a href="https://www.anonyme-spieler.org" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">anonyme-spieler.org</a> beraten lassen.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Während die Mehrheit der Menschen verantwortungsvolles Glücksspiel betreibt, kann das Glücksspiel für einige zu einem Problem werden. Nachstehend finden Sie unsere Richtlinien und Anweisungen, wie Sie das Glücksspiel von Ihnen, einem Familienmitglied oder einem Freund überwachen können, um sicherzustellen, dass es nicht zu einem Problem wird.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Scrollen Sie auf der Seite nach unten oder wählen Sie unten einen Titel:</p>
+
+                <ul class="responsible__list modern-list list-none text-slate-700 leading-relaxed space-y-2 mb-4">
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Schutz von Minderjährigen</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Verhinderung und Handhabung von zwanghaftem Glücksspiel</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Ist mein Glücksspiel problematisch?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Wie kann ich mein Konto einschränken?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Wie kann ich weitere Hilfe erhalten?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Was ist BetBlocker?</strong></li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Schutz von Minderjährigen
+                </h4>
+                <div class="section-divider"></div>
+
+                <div class="bg-red-50 border-l-4 border-red-600 p-6 rounded-r-xl mb-4">
+                    <p class="responsible__paragraph text-slate-800 leading-relaxed font-semibold">Es widerspricht strikt unseren Regeln, wenn jemand unter 18 Jahren an Glücksspielaktivitäten teilnimmt oder auf unserer Website ein Konto eröffnet oder spielt. Es ist eine Straftat für Minderjährige, an Glücksspielaktivitäten teilzunehmen.</p>
+                </div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Die Website ist nicht darauf ausgerichtet, Kinder oder Jugendliche anzuziehen. Wir sind ständig aktiv in unseren Bemühungen, Minderjährige aufzuspüren und von dem Versuch, auf unserer Website zu spielen, abzuhalten. Wir sind uns bewusst, dass das Internet für viele eine leicht zugängliche Ressource ist, und als solche ermutigen wir Eltern, Maßnahmen zu ergreifen, die dazu beitragen, ihre Kinder vor Glücksspielen für Minderjährige zu schützen, zum Beispiel:</p>
+
+                <ul class="responsible__list modern-list list-none text-slate-700 leading-relaxed space-y-2 mb-4">
+                    <li class="responsible__list-item">Lassen Sie Kinder nicht unbeaufsichtigt in der Nähe eines Computers oder Smart-Geräts, wenn sie leicht auf Websites/Anwendungen für Sportwetten zugreifen könnten.</li>
+                    <li class="responsible__list-item">Richten Sie Passwörter für alle Glücksspielprogramme ein.</li>
+                    <li class="responsible__list-item">Lassen Sie Minderjährige nicht an Glücksspielaktivitäten teilnehmen.</li>
+                    <li class="responsible__list-item">Behandeln Sie persönliche Daten wie Benutzername, Passwort und Einzelheiten zu den Einzahlungsmethoden vertraulich.</li>
+                    <li class="responsible__list-item">Informieren Sie Ihre Kinder über die Illegalität von Glücksspielen für Minderjährige und den potenziellen Schaden, der mit der Teilnahme an Glücksspielen verbunden ist.</li>
+                    <li class="responsible__list-item">Beschränken Sie die Zeit, in der Ihre Kinder Zugang zum Internet haben.</li>
+                    <li class="responsible__list-item">Achten Sie besonders auf die Inhalte, auf die Minderjährige über mobile Geräte zugreifen.</li>
+                    <li class="responsible__list-item">Nutzen Sie verfügbare Software-Filter- und Blockierwerkzeuge, wie zum Beispiel:</li>
+                </ul>
+
+                <div class="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-xl">
+                    <ul class="responsible__list modern-list list-none text-slate-800 leading-relaxed space-y-2">
+                        <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Gamlock</strong></li>
+                        <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Check Dein Leben</strong></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Verhinderung und Handhabung von zwanghaftem Glücksspiel
+                </h4>
+                <div class="section-divider"></div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wir sind uns der Tatsache bewusst, dass Glücksspiele zwar für die Mehrheit der daran teilnehmenden Menschen eine Form der Unterhaltung darstellen, ein kleiner Prozentsatz jedoch ein Problem entwickeln kann. Wir nehmen dieses Problem sehr ernst und haben eine Reihe von Maßnahmen ergriffen, die helfen sollen, zwanghaftes Glücksspiel zu verhindern und zu handhaben (siehe auch "Wie kann ich mein Konto einschränken"):</p>
+
+                <ul class="responsible__list numbered-list text-slate-700 leading-relaxed space-y-3">
+                    <li class="responsible__list-item">Bei der Schulung unseres Support-Teams müssen die Mitarbeiter lernen, problematisches und minderjähriges Glücksspiel zu erkennen und nach der Feststellung entsprechend zu handeln.</li>
+                    <li class="responsible__list-item">Wir führen ein Selbstausschlussprogramm ein, das es Spielern ermöglicht, ihren Zugang zu unserer Website leicht einzuschränken oder zu sperren.</li>
+                    <li class="responsible__list-item">Wir führen eine Funktion ein, mit der Spieler einen maximalen Einzahlungsbetrag festlegen können, der 1000,00 Euro pro Monat nicht übersteigt. Darüber hinaus können Spieler tägliche, wöchentliche oder monatliche Limits für Einzahlungen, Einsätze und Verluste festlegen.</li>
+                    <li class="responsible__list-item">Auf Anfrage oder bei Selbstausschluss werden wir einen Spieler daran hindern, Werbematerialien von unserer Website zu erhalten.</li>
+                    <li class="responsible__list-item">Wir bieten den Spielern über den Bereich 'Mein Konto' jederzeit einfachen Zugang zu ihrem Einzahlungsverlauf.</li>
+                    <li class="responsible__list-item">Wir bieten Spielern über den Abschnitt 'Mein Konto' jederzeit einfachen Zugang zu einer Zusammenfassung ihrer Wetten und ihrer Spielhistorie. Für eine vollständige 12-monatige Spielhistorie wenden Sie sich bitte an den Support.</li>
+                    <li class="responsible__list-item">Wir stellen den Spielern bei jedem Einloggen die kumulativen Einsätze, Gewinne und Verluste der letzten 30 Tage zur Verfügung, sobald Sie die Informationen, die Sie bestätigen können, gelesen und verstanden haben und weiterspielen.</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-xl uppercase font-bold text-amber-700 mb-3">Wir möchten die Nutzer unserer Website dringend bitten, Folgendes zu beachten:</h4>
+
+                <ul class="responsible__list modern-list list-none text-slate-700 leading-relaxed space-y-2">
+                    <li class="responsible__list-item">Glücksspiele sind ausschließlich eine Form der Unterhaltung und sollten in keiner Weise als Mittel zum Geldverdienen oder zur Schuldentilgung verwendet werden.</li>
+                    <li class="responsible__list-item">Die Ergebnisse des Glücksspiels werden durch den Zufall bestimmt, weshalb es keine Möglichkeit gibt, Gewinne zu gewährleisten.</li>
+                    <li class="responsible__list-item">Die Entscheidung zum Glücksspiel sollte immer aus freiem Willen getroffen werden, und das gewünschte Resultat sollte immer darin bestehen, Spaß zu haben.</li>
+                    <li class="responsible__list-item">Nutzer sollten immer sicherstellen, dass sie die Spielregeln kennen, bevor sie spielen.</li>
+                    <li class="responsible__list-item">Nutzer sollten sich immer darüber im Klaren sein, wie viel Zeit und Geld sie für das Spielen aufwenden.</li>
+                    <li class="responsible__list-item">Die Jagd nach Verlusten ist keine effektive Strategie und könnte zu weiteren Enttäuschungen führen.</li>
+                    <li class="responsible__list-item">Glücksspiele sollten nicht unter dem Einfluss von Alkohol oder anderen Substanzen gespielt werden.</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Ist mein Glücksspiel problematisch?
+                </h4>
+                <div class="section-divider"></div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wenn Sie sich nicht sicher sind, ob das Glücksspiel von Ihnen, einem Freund oder einem Familienmitglied problematisch ist, sollten Sie die folgenden Fragen in Betracht ziehen:</p>
+
+                <ul class="responsible__list modern-list list-none text-slate-700 leading-relaxed space-y-3">
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Meiden Sie Ihre täglichen Pflichten</strong> (Arbeit, Studium usw.), um Glücksspiel zu betreiben?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Benutzen Sie das Glücksspiel als eine Möglichkeit</strong>, um zu vermeiden, sich mit Problemen in Ihrem täglichen Leben auseinanderzusetzen?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Fühlen Sie sich verloren und verzweifelt</strong>, wenn Ihnen das Geld zum Spielen ausgeht?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Versuchen Sie oft, Verluste zurückzugewinnen?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Haben Sie schon einmal gelogen oder gestohlen</strong>, nur um an Geld für Glücksspiel oder die Rückzahlung von Schulden aus dem Glücksspiel zu kommen?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Haben Sie jemals versucht, zu vertuschen</strong>, wie viel Geld oder Zeit Sie für Glücksspiele ausgeben?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Spielen Sie so lange, bis Ihr Geld zum Glücksspiel aufgebraucht ist</strong>, und geben Sie dann Geld aus, das ursprünglich nicht zum Glücksspiel gedacht war?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Haben Sie sich durch Ihr Glücksspiel verschuldet?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Haben Sie wegen Ihrer Glücksspielaktivitäten Kritik von anderen erfahren?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Widerstrebt es Ihnen, Ihr 'Spielgeld' für etwas anderes als Glücksspiel zu verwenden?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Hat Ihr Interesse an Familie, Freunden und Hobbys</strong> durch Ihr Glücksspiel nachgelassen?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Stellen Sie fest, dass Ihnen das Glücksspiel wichtiger ist als Familie und Freunde?</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Verspüren Sie den Drang, mehr zu spielen</strong>, nachdem Streitigkeiten, Frustrationen oder Enttäuschungen aufgetreten sind?</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Fühlen Sie sich durch das Glücksspiel depressiv oder selbstmordgefährdet?</strong></li>
+                </ul>
+
+                <div class="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-xl mt-4 mb-4">
+                    <p class="responsible__paragraph text-slate-800 leading-relaxed font-semibold">Je mehr Fragen Sie mit 'Ja' beantwortet haben, die entweder Sie oder einen Freund/Familienangehörigen betreffen, desto wahrscheinlicher ist es, dass Sie oder sie ein Glücksspielproblem haben, das Aufmerksamkeit erfordert.</p>
+                </div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed">Eine Liste von Organisationen, die Ihnen Unterstützung und Hilfe bieten können, finden Sie unter <strong class="responsible__text-highlight text-amber-700 font-bold">"Wie kann ich weitere Hilfe erhalten"</strong>.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Wie kann ich mein Konto einschränken
+                </h4>
+                <div class="section-divider"></div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Um sicherzustellen, dass Sie Ihre Online-Glücksspiel-Erfahrung bei uns genießen und die Kontrolle über Ihr Spiel behalten, bieten wir Ihnen eine Reihe von Optionen an, um Sie beim verantwortungsvollen Glücksspiel zu unterstützen, und zwar wie folgt:</p>
+
+                <ul class="responsible__list modern-list list-none text-slate-700 leading-relaxed space-y-2 mb-4">
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Limits für Einzahlungen</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Auszeit-Periode</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Selbstausschluss</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Realitäts-Check</strong></li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Machen Sie eine Pause</strong></li>
+                </ul>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wir sind der Meinung, dass Spaß beim Spielen auf unserer Website von größter Bedeutung ist, und wir helfen Ihnen gerne dabei, sicherzustellen, dass Sie immer eine positive Erfahrung machen. Wenn Sie feststellen, dass Sie Schwierigkeiten haben, Ihr Glücksspiel zu kontrollieren, nutzen Sie bitte eine oder mehrere unserer folgenden Funktionen:</p>
+
+                <ul class="responsible__list numbered-list text-slate-700 leading-relaxed space-y-4">
+                    <li class="responsible__list-item">
+                        <strong class="responsible__text-highlight text-amber-700 font-bold text-lg">Persönliche Limits</strong>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mt-2 mb-2">Sie sind verpflichtet, ein Einzahlungslimit festzulegen, das 1.000 Euro monatlich nicht überschreitet.</p>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mb-3">Die Festlegung eines Einzahlungslimits können Sie von Ihrem <a href="#" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">Mein Konto</a> aus vornehmen.</p>
+                        <ul class="responsible__list modern-list list-none text-slate-600 leading-relaxed space-y-2 ml-6 mt-2 mb-3">
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Das tägliche Einzahlungslimit</strong>: gilt für jeden Tag, beginnend um 00:00 Uhr und endend um 23:59 Uhr.</li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Das wöchentliche Einzahlungslimit</strong>: gilt für jede Woche, beginnend am Montag um 00:00 Uhr und endend am Sonntag um 23:59 Uhr.</li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Monatliches Einzahlungslimit</strong>: Gilt für jeden Kalendermonat, beginnend um 00:00 Uhr des ersten Tages, an dem Sie das Limit festlegen, und endend 30 Tage später um 23:59 Uhr.</li>
+                        </ul>
+                        <p class="responsible__paragraph text-amber-700 leading-relaxed font-bold mb-2">SPIELLIMIT</p>
+                        <ul class="responsible__list modern-list list-none text-slate-600 leading-relaxed space-y-2 ml-6 mb-3">
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Das tägliche Spiellimit</strong>: gilt für jeden Tag, beginnend um 00:00 Uhr und endend um 23:59 Uhr.</li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Das wöchentliche Spiellimit</strong>: gilt für jede Woche, beginnend am Montag um 00:00 Uhr und endend am Sonntag um 23:59 Uhr.</li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Monatliches Spiellimit</strong>: Gilt für jeden Kalendermonat, beginnend um 00:00 Uhr des ersten Tages, an dem Sie das Limit festlegen, und endend 30 Tage später um 23:59 Uhr.</li>
+                        </ul>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mb-2">Bitte beachten Sie, dass sich die Zeiträume für die Einzahlung und Spielen auf die GMT beziehen.</p>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mb-2">Sie können auch ein Einsatzlimit für den Betrag, den Sie einsetzen können, oder für die Verluste, die Ihnen innerhalb eines Tages entstehen können, festlegen, indem Sie einfach einen unserer geschulten Operatoren per Chat kontaktieren.</p>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed">Sie können das Limit bis zu 1.000 Euro jederzeit ändern. Bitte beachten Sie, dass, wenn Sie sich entscheiden, Ihre persönlichen Limits zu erhöhen, die Erhöhung nach einer 24-stündigen Bedenkzeit von Ihnen bestätigt werden muss. Wenn Sie sich für eine Senkung Ihrer persönlichen Limits entscheiden, wird die Änderung sofort wirksam. Sie können sich auch dafür entscheiden, parallel Limits für Einzahlungen, Einsätze und Verluste für tägliche, wöchentliche und monatliche Zeiträume festzulegen. Wenn Sie sich dafür entscheiden, parallele Limits festzulegen, beachten Sie bitte, dass das niedrigste Limit gilt.</p>
+                    </li>
+                    <li class="responsible__list-item">
+                        <strong class="responsible__text-highlight text-amber-700 font-bold text-lg">Auszeit</strong>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mt-2 mb-2">Wenn Sie zu irgendeinem Zeitpunkt eine Pause von der Website einlegen und die Nutzung Ihres Kontos vorübergehend aussetzen möchten, können Sie eine der folgenden Auszeit-Optionen beantragen:</p>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mb-3">Wenn Sie eine Auszeit wünschen, klicken Sie <a href="#" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">hier</a> (wenn Sie nicht angemeldet sind, werden Sie dazu aufgefordert, sich anzumelden):</p>
+                        <ul class="responsible__list modern-list list-none text-slate-600 leading-relaxed space-y-2 ml-6">
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">24 Stunden "Auszeit"-Periode</strong>: Während einer "Auszeit"-Periode beschränken wir Ihr Konto nur auf die spezifisch angeforderte Marke.</li>
+                        </ul>
+                    </li>
+                    <li class="responsible__list-item">
+                        <strong class="responsible__text-highlight text-amber-700 font-bold text-lg">Pause-Schaltfläche (Spielpause)</strong>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mt-2">Ermöglicht es Ihnen, jederzeit eine sofortige Pause von der Website einzulegen und die Nutzung Ihres Kontos für 24 Stunden auszusetzen.</p>
+                    </li>
+                    <li class="responsible__list-item">
+                        <strong class="responsible__text-highlight text-amber-700 font-bold text-lg">Selbstausschluss</strong>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mt-2 mb-2">Wenn Sie über Ihr Spielverhalten besorgt sind und Ihr Glücksspiel einschränken möchten, können Sie eine Selbstausschlussperiode beantragen und wir werden Ihr(e) Konto(s) auf Ihren Antrag hin schließen.</p>
+                        <p class="responsible__paragraph text-slate-700 leading-relaxed mb-3">Sie können einen Selbstausschluss für einen der untenstehenden Zeiträume beantragen, indem Sie einen unserer geschulten Mitarbeiter per Chat kontaktieren:</p>
+                        <ul class="responsible__list modern-list list-none text-slate-600 leading-relaxed space-y-2 ml-6">
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">3 Monate</strong></li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">6 Monate</strong></li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">1 Jahr</strong></li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">2 Jahre</strong></li>
+                            <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">5 Jahre</strong></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <div class="bg-red-50 border-l-4 border-red-600 p-6 rounded-r-xl mb-4">
+                    <p class="responsible__paragraph text-slate-800 leading-relaxed font-semibold"><strong class="responsible__text-highlight text-red-700 font-bold">Sie können entweder den Selbstausschluss von allen von uns betriebenen Websites oder von dieser Website beantragen.</strong></p>
+                </div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wenden Sie sich an unseren Kundensupport, um eine andere Selbstausschlussperiode (mindestens 6 Monate) zu beantragen.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Sie können den Selbstausschluss <a href="#" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">hier</a> oder durch Kontaktaufnahme mit einem unserer geschulten Mitarbeiter per Chat oder Telefon oder durch Anklicken von "Kontakt" beantragen (wenn Sie nicht eingeloggt sind, müssen Sie sich einloggen, um den Selbstausschluss zu beantragen).</p>
+
+                <div class="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-xl mb-4">
+                    <p class="responsible__paragraph text-slate-800 leading-relaxed font-semibold"><strong class="responsible__text-highlight text-amber-700 font-bold">Sobald Sie sich selbst ausgeschlossen haben, können Sie Ihren Selbstausschluss für einen oder mehrere weitere Zeiträume von mindestens 6 Monaten verlängern.</strong></p>
+                </div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wenn Sie sich für den Selbstausschluss von allen von uns betriebenen Websites entscheiden, werden während dieser Selbstausschlussperiode alle Ihre von uns entdeckten Konten gesperrt und Sie dürfen während der Selbstausschlussperiode kein neues Konto bei uns eröffnen. Alle neuen Konten, die Sie während Ihrer Ausschlussperiode zu eröffnen versuchen, werden blockiert, sobald sie von uns entdeckt werden. Falls Sie gegen Ihren Selbstausschluss verstoßen, indem Sie ein neues Konto mit einer anderen von uns betriebenen Marke eröffnen, werden wir ein solches Konto schließen und sind möglicherweise nicht verpflichtet, Ihnen Gelder zurückzuerstatten, die eventuell in Verbindung mit diesem Konto eingesetzt oder gewonnen wurden.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wenn Sie sich für einen Selbstausschluss von dieser Website entscheiden, wird Ihr Konto auf dieser Website gesperrt, und Sie können während dieser Zeit des Selbstausschlusses kein Konto auf dieser Website eröffnen. Alle neuen Konten, die Sie während der Ausschlussperiode auf dieser Website zu eröffnen versuchen, werden blockiert, sobald sie von uns entdeckt werden. Falls Sie gegen Ihren Selbstausschluss verstoßen, indem Sie ein neues Konto auf dieser Website eröffnen, werden wir ein solches Konto schließen und sind nicht verpflichtet, Ihnen Gelder zurückzuerstatten, die möglicherweise in Verbindung mit diesem Konto eingesetzt oder gewonnen wurden.</p>
+
+                <div class="bg-red-50 border-l-4 border-red-600 p-6 rounded-r-xl mb-4">
+                    <p class="responsible__paragraph text-slate-800 leading-relaxed font-semibold"><strong class="responsible__text-highlight text-red-700 font-bold">Bitte beachten Sie, dass Sie, wenn Sie sich entscheiden, Ihr Konto/Ihre Konten am Ende der von Ihnen gewählten Selbstausschlussperiode zu reaktivieren, einen unserer Mitarbeiter benachrichtigen müssen, indem Sie unseren Kundensupport anrufen, um die Reaktivierung Ihres Kontos zu beantragen, das frühestens 24 Stunden nach Ihrer Anfrage reaktiviert wird.</strong></p>
+                </div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wenn Sie sich für einen Selbstausschluss für einen beliebigen Zeitraum entscheiden, wird Ihr Konto geschlossen und alle einlösbaren Beträge auf Ihrem Konto werden Ihnen zurückerstattet.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Wenn Sie sich für einen Selbstausschluss entscheiden, empfehlen wir Ihnen, den Selbstausschluss von allen anderen Online-Glücksspielanbietern, bei denen Sie ein Konto unterhalten, in Erwägung zu ziehen.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed">Wir setzen uns dafür ein, dass Sie während Ihres Selbstausschlusses keine Promotion-Materialien von uns erhalten. Wenn Sie sich vom Erhalt unserer Promotions-Materialien abmelden möchten, ohne sich selbst ausgeschlossen zu haben, können Sie sich <a href="#" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">hier</a> abmelden.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-xl uppercase font-bold text-amber-700 mb-3">5. Realitäts-Check</h4>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed">Wir werden Sie daran erinnern, dass Sie eine Stunde lang auf unserer Website gespielt haben. Nach einer Stunde erscheint eine Systemmeldung, die Sie darüber informiert, wie lange Sie gespielt haben, gefolgt von einer 5-minütigen Spielpause.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-xl uppercase font-bold text-amber-700 mb-3">6. Limits für Sitzungszeiten</h4>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed">Wir geben Ihnen die Möglichkeit, für jede Sitzung eine Begrenzung der Spieldauer festzulegen. Wenn Sie Ihr Limit für Sitzungen festlegen möchten, wenden Sie sich bitte per Chat an einen unserer geschulten Mitarbeiter.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    Wie kann ich weitere Hilfe erhalten?
+                </h4>
+                <div class="section-divider"></div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4">Es gibt viele Organisationen, die Einzelpersonen, die ein Problem mit dem Glücksspiel entwickeln, Unterstützung und Hilfe anbieten können. Wenn Sie zu irgendeinem Zeitpunkt erkennen, dass Sie Ihr Spielverhalten nicht kontrollieren können und unsere Website nicht in einer sicheren und verantwortungsvollen Weise genießen können, empfehlen wir Ihnen dringend, sich umgehend an eine der folgenden professionellen Organisationen zu wenden, um professionelle Beratung zu erhalten:</p>
+
+                <div class="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-xl">
+                    <ul class="responsible__list modern-list list-none text-slate-800 leading-relaxed space-y-2">
+                        <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Spielen mit Verantwortung</strong></li>
+                        <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Verspiel nicht Dein Leben</strong></li>
+                        <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">check-dein-spiel.de</strong></li>
+                        <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Selbsttest</strong></li>
+                    </ul>
+                </div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mt-4 mb-4">Sie können auch die folgende Software verwenden, die Ihren Computer davon abhält, Online-Glücksspiel-Websites aufzurufen: <strong class="responsible__text-highlight text-amber-700 font-bold">Cyber Patrol</strong></p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed">Wir ermutigen Sie, <strong class="responsible__text-highlight text-amber-700 font-bold">VERANTWORTUNGSVOLL ZU SPIELEN</strong>. Wie immer steht Ihnen unser Support-Team für weitere Fragen gerne zur Verfügung, klicken Sie einfach auf: <a href="#" class="text-amber-600 hover:text-amber-700 underline font-semibold transition-colors">Kontakt</a></p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="responsible__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    6. BetBlocker
+                </h4>
+                <div class="section-divider"></div>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4"><strong class="responsible__text-highlight text-amber-700 font-bold">BetBlocker</strong> ist eine kostenlose Software, die Sie auf Ihrem Gerät / Ihren Geräten installieren können und die Ihnen hilft, Ihr Glücksspiel verantwortungsvoll zu verwalten.</p>
+
+                <p class="responsible__paragraph text-slate-700 leading-relaxed mb-4"><strong class="responsible__text-highlight text-amber-700 font-bold">BetBlocker</strong> bietet verschiedene Sperroptionen:</p>
+
+                <ul class="responsible__list modern-list list-none text-slate-700 leading-relaxed space-y-3 mb-4">
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Krisenreaktion</strong>: Eine fortlaufende Sperre, die typischerweise nach einem bedeutenden Verlust aktiviert wird.</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Schadensminimierung</strong>: Ermöglicht es Benutzern, Sperrzeiten im Voraus zu planen.</li>
+                    <li class="responsible__list-item"><strong class="responsible__text-highlight text-amber-700 font-bold">Elterliche Kontrolle</strong>: Eine passwortgeschützte Sperre, die Eltern aktivieren können, während ihre Kinder das Gerät benutzen, und die sie später deaktivieren können.</li>
+                </ul>
+
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-amber-600/30 p-8 rounded-xl text-center">
+                    <p class="responsible__paragraph text-slate-800 leading-relaxed text-lg font-semibold">Wir ermutigen Sie bei <strong class="responsible__text-highlight text-amber-700 font-bold">Casinoplatform</strong> <strong class="responsible__text-highlight text-amber-700 font-bold">VERANTWORTUNGSVOLL ZU SPIELEN</strong> und entspannt zu sein. Wie immer wird unser Kundendienst mit Freude jede weitere Frage beantworten, klicken Sie einfach auf <a href="#" class="text-amber-600 hover:text-amber-700 underline font-bold transition-colors">Kontakt</a></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<footer class="footer bg-slate-900 border-t border-amber-600/20 mt-16">
+    <div class="footer__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto py-12 flex flex-col items-center gap-6">
+        <div class="footer__legal-wrapper text-sm text-slate-300 uppercase font-semibold flex items-center gap-3 flex-wrap justify-center">
+            <a href="../privacy_policy" class="footer__legal-link hover:text-amber-500 transition-colors">Datenschutzrichtlinie</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../terms_and_conditions" class="footer__legal-link hover:text-amber-500 transition-colors">AGB</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../responsible_gaming" class="footer__legal-link hover:text-amber-500 transition-colors">Verantwortungsvolles Spielen</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../about_us" class="footer__legal-link hover:text-amber-500 transition-colors">Über uns</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../contact_us" class="footer__legal-link hover:text-amber-500 transition-colors">Kontaktieren Sie uns</a>
+        </div>
+
+        <div class="footer__organization-wrapper flex items-center justify-center w-full gap-6 max-md:flex-wrap">
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gambleaware.org/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/gambleaware.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gamcare.org">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/gamcare.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://wirtschaftsrat.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/wirtshaftsrat.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.check-dein-spiel.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/checkdeinspiel.svg" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.spielsucht-therapie.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/spielsucht.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gluecksspiel-behoerde.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/lizenz.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.bzga.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/bzga.png" alt="organization">
+            </a>
+        </div>
+
+        <span class="footer__copyright text-slate-400 text-xs text-center font-medium">Alle Rechte vorbehalten © 2025</span>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Alle Rechte vorbehalten. Die Spiele auf dieser Website werden von SkillOn Net Limited betrieben, einem unter der Gesetzgebung von Malta registrierten Unternehmen mit Sitz in Office 1/5297, Level G, Quantum House, 75, Abate Rigord Street, Malta. SkillOn Net Limited ist ein behördlich zugelassener Veranstalter von virtuellen Automatenspielen. Das Angebot erfolgt unter der Aufsicht der Gemeinsamen Glücksspielbehörde der Länder (GGL).
+        </p>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Wenn Spielen zum Problem wird, sind wir für Sie cA Hilfe unter buwei.de oder 0800 6552255 / DPO@skillonnet.com. Spielteilnahme ab 18 Jahren.
+        </p>
+    </div>
+</footer>
+</body>
+
+</html>

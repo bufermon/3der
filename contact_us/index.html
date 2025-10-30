@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontaktieren Sie Uns</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet">
+
+    <style>
+        :root {
+            --var-fs: 1vw;
+            font-size: var(--var-fs);
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        @media screen and (max-width: 1280px) {
+            :root {
+                --var-fs: 1.5vw;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            :root {
+                --var-fs: 2vw;
+            }
+        }
+
+        @media screen and (max-width: 640px) {
+            :root {
+                --var-fs: 2.75vw;
+            }
+        }
+
+        /* Modern Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-slide-in {
+            animation: slideIn 0.6s ease-out forwards;
+        }
+
+        .animate-slide-down {
+            animation: slideDown 0.5s ease-out forwards;
+        }
+
+        /* Gradient Backgrounds */
+        .gradient-primary {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+
+        .gradient-accent {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+        }
+
+        /* Modern Card Styles */
+        .modern-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95) 0%, rgba(51, 65, 85, 0.95) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(217, 119, 6, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        /* Button Styles */
+        .btn-primary {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(217, 119, 6, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1e293b;
+            border: 2px solid rgba(217, 119, 6, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            color: white;
+            border-color: transparent;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(217, 119, 6, 0.3);
+        }
+
+        /* Text Glow Effect */
+        .text-glow {
+            text-shadow: 0 0 20px rgba(217, 119, 6, 0.5);
+        }
+
+        /* Input Styles */
+        .modern-input {
+            background: rgba(255, 255, 255, 0.95);
+            border: 2px solid rgba(217, 119, 6, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .modern-input:focus {
+            outline: none;
+            border-color: rgba(217, 119, 6, 0.6);
+            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.1);
+            background: white;
+        }
+
+        .modern-input:hover {
+            border-color: rgba(217, 119, 6, 0.4);
+        }
+
+        /* Toast Animation */
+        .toast-show {
+            animation: slideDown 0.5s ease-out forwards;
+        }
+
+        .toast-hide {
+            animation: fadeOut 0.5s ease-out forwards;
+        }
+
+        @keyframes fadeOut {
+            from {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            to {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Label Animation */
+        .input-group {
+            position: relative;
+        }
+
+        .input-group label {
+            transition: all 0.3s ease;
+        }
+
+        .input-group input:focus + label,
+        .input-group textarea:focus + label {
+            color: #d97706;
+        }
+    </style>
+</head>
+
+<body class="document_body gradient-primary min-h-screen">
+<header class="header bg-slate-900/95 backdrop-blur-md border-b border-amber-600/20 py-6 flex justify-center fixed w-full top-0 left-0 z-50 shadow-xl">
+    <div class="header__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto flex items-center justify-between">
+        <h1 class="header__title text-3xl text-white uppercase font-black max-md:text-2xl text-glow animate-slide-in">
+            Kontaktieren Sie Uns
+        </h1>
+
+        <a class="btn-secondary block py-3 px-6 font-black uppercase rounded-xl shadow-lg hover:shadow-xl transition-all"
+           href="../">
+            zurück zur Homepage
+        </a>
+    </div>
+</header>
+
+<div id="toast"
+     class="toast fixed top-24 right-4 max-md:right-1/2 max-md:translate-x-1/2 gradient-accent text-white text-center max-md:text-lg px-6 py-4 rounded-xl shadow-2xl hidden z-50 font-bold border-2 border-amber-300">
+    ✓ Erfolgreich gesendet
+</div>
+
+<main class="contact pt-32 pb-16">
+    <div class="contact__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto flex flex-col items-center gap-8">
+
+        <!-- Info Section -->
+        <div class="modern-card rounded-2xl shadow-2xl p-8 w-full animate-fade-in">
+            <div class="flex flex-col gap-6 items-center">
+                <div class="w-16 h-16 gradient-accent rounded-full flex items-center justify-center shadow-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                </div>
+
+                <p class="contact__paragraph font-semibold text-center text-slate-200 text-lg leading-relaxed">
+                    Unsere Sektion Häufig gestellte Fragen deckt eine große Themenvielfalt ab und kann vielleicht Ihre Anfrage sofort beantworten.
+                </p>
+
+                <div class="w-full h-px bg-gradient-to-r from-transparent via-amber-600 to-transparent"></div>
+
+                <p class="contact__paragraph font-semibold text-center text-slate-200 text-lg leading-relaxed">
+                    Alternativ können Sie Ihre Anfrage unten einreichen.
+                </p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="modern-card rounded-2xl shadow-2xl p-10 max-md:p-6 w-full animate-fade-in" style="animation-delay: 0.2s;">
+            <h2 class="text-2xl font-black text-white mb-8 text-center uppercase text-glow">Kontaktformular</h2>
+
+            <form id="form" class="contact__form w-full grid grid-cols-2 max-md:grid-cols-1 gap-6" action="#">
+                <div class="contact__input-wrapper flex flex-col gap-3 w-full">
+                    <label class="contact__input-label text-sm text-slate-300 font-semibold uppercase tracking-wide" for="first_name">
+                        Vorname *
+                    </label>
+                    <input required class="modern-input contact__input w-full rounded-lg py-3 px-4 text-slate-800 font-medium"
+                           type="text"
+                           id="first_name"
+                           name="first_name"
+                           placeholder="Ihr Vorname">
+                </div>
+
+                <div class="contact__input-wrapper flex flex-col gap-3 w-full">
+                    <label class="contact__input-label text-sm text-slate-300 font-semibold uppercase tracking-wide" for="last_name">
+                        Nachname *
+                    </label>
+                    <input required class="modern-input contact__input w-full rounded-lg py-3 px-4 text-slate-800 font-medium"
+                           type="text"
+                           id="last_name"
+                           name="last_name"
+                           placeholder="Ihr Nachname">
+                </div>
+
+                <div class="contact__input-wrapper flex flex-col gap-3 w-full col-span-2 max-md:col-span-1">
+                    <label class="contact__input-label text-sm text-slate-300 font-semibold uppercase tracking-wide" for="email">
+                        E-Mail-Adresse *
+                    </label>
+                    <input required class="modern-input contact__input w-full rounded-lg py-3 px-4 text-slate-800 font-medium"
+                           type="email"
+                           id="email"
+                           name="email"
+                           placeholder="ihre.email@beispiel.de">
+                </div>
+
+                <div class="contact__input-wrapper flex flex-col gap-3 w-full col-span-2 max-md:col-span-1">
+                    <label class="contact__input-label text-sm text-slate-300 font-semibold uppercase tracking-wide" for="subject">
+                        Thema *
+                    </label>
+                    <input required class="modern-input contact__input w-full rounded-lg py-3 px-4 text-slate-800 font-medium"
+                           type="text"
+                           id="subject"
+                           name="subject"
+                           placeholder="Betreff Ihrer Nachricht">
+                </div>
+
+                <div class="contact__input-wrapper flex flex-col gap-3 w-full col-span-2 max-md:col-span-1">
+                    <label class="contact__input-label text-sm text-slate-300 font-semibold uppercase tracking-wide" for="message">
+                        Betreff *
+                    </label>
+                    <textarea required rows="6"
+                              class="modern-input contact__input w-full rounded-lg py-3 px-4 text-slate-800 font-medium resize-none"
+                              id="message"
+                              name="message"
+                              placeholder="Ihre Nachricht an uns..."></textarea>
+                </div>
+
+                <div class="col-span-2 max-md:col-span-1 flex flex-col items-center gap-4 mt-4">
+                    <button
+                            class="contact__button btn-primary w-2/3 max-md:w-full py-4 font-black text-lg uppercase rounded-xl shadow-xl"
+                            type="submit">
+                        Nachricht Senden
+                    </button>
+                    <p class="text-slate-400 text-xs text-center">* Pflichtfelder</p>
+                </div>
+            </form>
+        </div>
+
+        <!-- Additional Contact Info -->
+        <div class="grid grid-cols-3 max-md:grid-cols-1 gap-6 w-full mt-4 animate-fade-in" style="animation-delay: 0.4s;">
+            <div class="bg-slate-800/50 backdrop-blur-sm border border-amber-600/20 rounded-xl p-6 text-center hover:border-amber-600/40 transition-all">
+                <div class="w-12 h-12 gradient-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-white font-bold mb-2 uppercase text-sm">Support 24/7</h3>
+                <p class="text-slate-300 text-xs">Rund um die Uhr für Sie da</p>
+            </div>
+
+            <div class="bg-slate-800/50 backdrop-blur-sm border border-amber-600/20 rounded-xl p-6 text-center hover:border-amber-600/40 transition-all">
+                <div class="w-12 h-12 gradient-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="text-white font-bold mb-2 uppercase text-sm">Schnelle Antwort</h3>
+                <p class="text-slate-300 text-xs">Innerhalb von 24 Stunden</p>
+            </div>
+
+            <div class="bg-slate-800/50 backdrop-blur-sm border border-amber-600/20 rounded-xl p-6 text-center hover:border-amber-600/40 transition-all max-md:col-span-1">
+                <div class="w-12 h-12 gradient-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                </div>
+                <h3 class="text-white font-bold mb-2 uppercase text-sm">Sicher & Vertraulich</h3>
+                <p class="text-slate-300 text-xs">Ihre Daten sind geschützt</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer bg-slate-900 border-t border-amber-600/20 mt-16">
+    <div class="footer__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto py-12 flex flex-col items-center gap-6">
+        <div class="footer__legal-wrapper text-sm text-slate-300 uppercase font-semibold flex items-center gap-3 flex-wrap justify-center">
+            <a href="../privacy_policy" class="footer__legal-link hover:text-amber-500 transition-colors">Datenschutzrichtlinie</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../terms_and_conditions" class="footer__legal-link hover:text-amber-500 transition-colors">AGB</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../responsible_gaming" class="footer__legal-link hover:text-amber-500 transition-colors">Verantwortungsvolles Spielen</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../about_us" class="footer__legal-link hover:text-amber-500 transition-colors">Über uns</a>
+
+            <span class="footer__legal-divisor text-amber-600">|</span>
+
+            <a href="../contact_us" class="footer__legal-link hover:text-amber-500 transition-colors">Kontaktieren Sie uns</a>
+        </div>
+
+        <div class="footer__organization-wrapper flex items-center justify-center w-full gap-6 max-md:flex-wrap">
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gambleaware.org/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/gambleaware.png"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gamcare.org">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/gamcare.png"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://wirtschaftsrat.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/wirtshaftsrat.png"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.check-dein-spiel.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/checkdeinspiel.svg"
+                     alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.spielsucht-therapie.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/spielsucht.png"
+                     alt="organization">
+            </a>
+
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gluecksspiel-behoerde.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/lizenz.png"
+                     alt="organization">
+            </a>
+
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.bzga.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10"
+                     src="../assets/bzga.png" alt="organization">
+            </a>
+        </div>
+
+        <span class="footer__copyright text-slate-400 text-xs text-center font-medium">Alle Rechte vorbehalten © 2025</span>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Alle Rechte vorbehalten. Die Spiele auf dieser Website werden von SkillOn Net Limited betrieben, einem unter der Gesetzgebung von Malta registrierten Unternehmen mit Sitz in Office 1/5297, Level G, Quantum House, 75, Abate Rigord Street, Malta. SkillOn Net Limited ist ein behördlich zugelassener Veranstalter von virtuellen Automatenspielen. Das Angebot erfolgt unter der Aufsicht der Gemeinsamen Glücksspielbehörde der Länder (GGL).
+        </p>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Wenn Spielen zum Problem wird, sind wir für Sie cA Hilfe unter buwei.de oder 0800 6552255 /
+            DPO@skillonnet.com.
+            Spielteilnahme ab 18 Jahren.
+        </p>
+    </div>
+</footer>
+
+<script>
+    const form = document.getElementById('form');
+    const toast = document.getElementById('toast');
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        form.reset();
+
+        toast.classList.remove('hidden');
+        toast.classList.add('toast-show');
+
+        setTimeout(() => {
+            toast.classList.add('toast-hide');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('toast-show', 'toast-hide');
+            }, 500);
+        }, 3000);
+    });
+</script>
+</body>
+
+</html>

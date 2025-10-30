@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzrichtlinien</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet">
+
+    <style>
+        :root {
+            --var-fs: 1vw;
+            font-size: var(--var-fs);
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        @media screen and (max-width: 1280px) {
+            :root {
+                --var-fs: 1.5vw;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            :root {
+                --var-fs: 2vw;
+            }
+        }
+
+        @media screen and (max-width: 640px) {
+            :root {
+                --var-fs: 2.75vw;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-slide-in {
+            animation: slideIn 0.6s ease-out forwards;
+        }
+
+        .gradient-primary {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+
+        .gradient-accent {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+        }
+
+        .modern-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.98) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(217, 119, 6, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1e293b;
+            border: 2px solid rgba(217, 119, 6, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+            color: white;
+            border-color: transparent;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(217, 119, 6, 0.3);
+        }
+
+        .text-glow {
+            text-shadow: 0 0 20px rgba(217, 119, 6, 0.5);
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #d97706, transparent);
+            margin: 1rem 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .content-section {
+            opacity: 0;
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        .modern-table {
+            border-collapse: separate;
+            border-spacing: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 2px solid rgba(217, 119, 6, 0.2);
+        }
+
+        .modern-table th {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            color: white;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.875rem;
+            letter-spacing: 0.05em;
+        }
+
+        .modern-table td {
+            border-color: rgba(217, 119, 6, 0.1);
+        }
+
+        .modern-table tr:hover {
+            background-color: rgba(217, 119, 6, 0.05);
+        }
+
+        .modern-list li {
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .modern-list li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #d97706;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body class="document_body gradient-primary min-h-screen">
+<header class="header bg-slate-900/95 backdrop-blur-md border-b border-amber-600/20 py-6 flex justify-center fixed w-full top-0 left-0 z-50 shadow-xl">
+    <div class="header__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto flex items-center justify-between">
+        <h1 class="header__title text-3xl text-white uppercase font-black max-md:text-2xl text-glow animate-slide-in">
+            Datenschutzrichtlinien
+        </h1>
+        <a class="btn-secondary block py-3 px-6 font-black uppercase rounded-xl shadow-lg hover:shadow-xl transition-all" href="../">zurück zur Homepage</a>
+    </div>
+</header>
+
+<main class="privacy pt-32 pb-16">
+    <div class="privacy__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto">
+        <div class="modern-card rounded-2xl shadow-2xl px-12 py-12 max-md:px-6 max-md:py-8 flex flex-col gap-6 animate-fade-in">
+
+            <p class="privacy__paragraph text-slate-600 text-sm italic">Zuletzt überarbeitet am: 22.07.2022</p>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    EINLEITUNG
+                </h4>
+                <div class="section-divider"></div>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">SkillOn Net Limited, wozu alle unten unter dem "Die Gruppe"-Abschnitt aufgeführten Einheiten gehören, einschließlich ihre Partner, gemeinsam, das " Unternehmen Bietet Online Glücksspieldienste, gemeinsam, die "Dienste"an über: Seine hauseigenen Marken (jede eine "hauseigene Marke"; zusammen mit dem Unternehmen: "Gruppe","wir", "unser" oder "uns") und Drittpartei-Marken und deren Partner (jede "White Label-Marke").</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Die Gruppe hat sich verpflichtet den Datenschutzerwartungen ihrer Kunden gerecht zu werden ("Nutzer", "Sie" oder "Ihr(e)"). Dementsprechend haben wir diese Datenschutzbestimmungen eingesetzt, die unsere Praktiken zum Datenschutz beschreiben, wozu auch gehört offenzulegen, wie wir Ihre persönlichen Daten sammeln, nutzen, offenlegen und schützen, sowie Ihnen Ihre Rechte in Bezug auf Ihre persönlichen Daten zu erläutern.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">In diesen Datenschutzbestimmungen erhalten Sie Infromationen zu Folgendem:</p>
+                <ul class="privacy__list modern-list list-none text-slate-700 leading-relaxed space-y-2 mb-4">
+                    <li class="privacy__list-item">DIE GRUPPE</li>
+                    <li class="privacy__list-item">WELCHE INFORMATIONEN WIR SAMMELN</li>
+                    <li class="privacy__list-item">MINDERJÄHRIGE</li>
+                    <li class="privacy__list-item">RICHTLINIEN ZUR VERARBEITUNG PERSONZENBEZOGENER DATEN</li>
+                    <li class="privacy__list-item">WIE WIR DIE GESAMMELTEN INFORMATIONEN NUTZEN</li>
+                    <li class="privacy__list-item">WERBUNG</li>
+                    <li class="privacy__list-item">MIT WEM WIR DIE INFORMATIONEN TEILEN</li>
+                    <li class="privacy__list-item">INTERNATIONALEN TRANSFER VON INFORMATIONEN</li>
+                    <li class="privacy__list-item">DRITTPARTEI-TRACKING-TECHNOLOGIEN</li>
+                    <li class="privacy__list-item">DRITTPARTEI-DIENSTE</li>
+                    <li class="privacy__list-item">SPEICHERUNG PERSÖNLICHER INFORMATIONEN</li>
+                    <li class="privacy__list-item">IHRE RECHTE</li>
+                    <li class="privacy__list-item">WIE WIR IHRE INFORMATIONEN ABSICHERN</li>
+                    <li class="privacy__list-item">ÄNDERUNGEN DER DATENSCHUTZBESTIMMUNGEN</li>
+                    <li class="privacy__list-item">WIE SIE UNS KONTAKTIEREN KÖNNEN</li>
+                    <li class="privacy__list-item">COOKIE POLICY</li>
+                </ul>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed">Wir empfehlen Ihnen, die Datenschutzbestimmungen sorgfältig durchzulesen und zu nutzen, um gut informierte Entscheidungen zu treffen. Indem Sie die Webseiten, mobilen Apps oder anderes Online-Eigentum der Gruppe besuchen oder indem Sie ein Konto über unsere Dienste erstellen, stimmen Sie hiermit den Datenschutzbestimmungen zu.</p>
+            </div>
+
+            <div class="content-section">
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Die Gruppe bietet Dienste über die folgenden Anwendungen und Plattformen (gemeinsam die "Platforms") an:</p>
+                <ul class="privacy__list modern-list list-none text-slate-700 leading-relaxed space-y-2">
+                    <li class="privacy__list-item">Internet Webseiten</li>
+                    <li class="privacy__list-item">Herunterladbare Anwendungen und Software ("Software"), wie native Anwendungen, die über mobile App Stores und PC und Mac Desktop-Software vertrieben werden und auf Ihren Computer heruntergeladen werden können</li>
+                    <li class="privacy__list-item">Nicht-herunterladbare Online-Anwendungen (z.B. Flash-Anwendungen, HTML5-Anwendungen, etc.)</li>
+                    <li class="privacy__list-item">Facebook-Anwendungen</li>
+                    <li class="privacy__list-item">White Label-Marken</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    WELCHE INFORMATIONEN WIR SAMMELN
+                </h4>
+                <div class="section-divider"></div>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed">Wir sammeln zwei Arten von Informationen über unsere Nutzer:</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">Persönliche Daten</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Die erste Art der Informationen sind Daten, die ein Individuum identifizieren oder es annehmbar mit angemessenem Aufwand identifizieren ("Persönliche Daten"). Zu persönlichen Daten, die gesammelt werden, können die folgenden gehören:</p>
+                <ul class="privacy__list modern-list list-none text-slate-700 leading-relaxed space-y-3">
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Registrierungs-Daten:</strong> Wenn Sie ein Konto eröffnen und registrieren, um unsere Dienste zu nutzen, werden Sie gebeten uns bestimmte Daten zu Ihnen zur Verfügung zu stellen, wie etwa: Vor- und Nachname, E-Mail-Adresse, Geschlecht, Geburtstag, Wohnadresse, Ausweisnummer, Telefonnummer, Beruf, etc.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Behördliches Ausweisdokument:</strong> In einigen Fällen wird von Ihnen verlangt, eine Kopie eines behördlichen Ausweisdokuments zur Verifizierung Ihrer Identität zur Verfügung zu stellen. Bitte beachten Sie, dass diese Information für einige Funktionen unserer Dienste notwendig ist.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Zahlungsinformationen:</strong> Um alle Funktionen unserer Dienste nutzen zu können (z.B. Einsätze platzieren, Einkäufe durchführen, in Turnieren spielen, etc.) werden Zahlungsinformationen von Ihnen gesammelt, wie etwa Ihre Kreditkartennummer und Kontodetails.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Freiwillige Informationen:</strong> Wir sammeln auch Informationen, die Sie uns freiwillig zur Verfügung stellen. Zum Beispiel, wenn Sie auf Kommunikationen von uns antworten, mit uns per E-Mail kommunizieren oder bei der Nutzung unserer Dienste, wie etwa bei der Chat-Funktion oder in Spielen zusätzliche Informationen über sich mit uns teilen.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Geräteinformationen:</strong> Wir sammeln bestimmte Arten von Verbindungsdetails und Informationen, die Ihr Gerät, Ihre Software oder Hardware betreffen, die Sie identifizieren könnten, wie etwa: eindeutige Kennzeichner Ihres Geräts (z.B. UDID, IMEI, Mac-Adresse), Browser-Fingerprint, IP-Adresse und Geo-Positionsdaten.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Telefonanrufe:</strong> Wir überprüfen und zeichnen Telefonanrufe auf, für unseren Kundendienst, Schulungen und/oder zu Zwecken der Sicherheit.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Soziale Netzwerke:</strong> Wenn Sie sich über das Konto Ihres sozialen Netzwerkes registrieren (wie etwa Ihr Facebook-Konto), um die Dienste zu nutzen oder Ihr Spielerkonto mit einem derartigen Konto verbinden, erlangen wir Zugang zu wesentlichen Informationen Ihres sozialen Netzwerkkontos, wie etwa Ihren Namen, Geburtsdatum, Profilbild und Freundesliste, sowie Informationen, die Sie auf einem solchen Konto öffentlich verfügbar gemacht haben.</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Außerdem könnten Sie in der Lage sein über Ihr soziales Netzwerk "einen Freund einzuladen", die Dienste zu nutzen, wenn Sie die Dienste nutzen. Sollte diese Person die Einladung annehmen, könnten wir persönliche Daten von ihr/ihm erhalten, wie Name, E-Mail-Adresse, Telefonnummer und Geburtsdatum. Wir werden die persönlichen Daten zu den hier angegebenen Zwecken nutzen und derlei Informationen ausschließlich, wie in diesen Datenschutzbestimmungen angegeben, an Drittparteien weitergeben.</p>
+                <ul class="privacy__list modern-list list-none text-slate-700 leading-relaxed space-y-3">
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Feedback, Bewertungen und Empfehlungen:</strong> Wir sammeln und veröffentlichen Empfehlungen, Bewertungen und Feedback zufriedener Kunden, die unsere Dienste in Anspruch nehmen, und zwar zusätzlich zu anderen unterstützenden Maßnahmen. Mit Ihrem Einverständnis können wir solche persönlichen Empfehlungen zusammen mit Ihrem Namen auf unseren Seiten veröffentlichen. Wenn Sie Ihre Empfehlung aktualisieren oder löschen wollen, dann klicken Sie Contact Us.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Informationen, die wir von Drittparteien sammeln:</strong> Wir sammeln persönliche Daten von Serviceanbietern von Drittparteien, wie Informationen über Ihre Bonitätsgeschichte von Kreditbüros und weitere finanzielle Informationen, die relevant für die Versorgung der Dienste sind, sowie Informationen, die zusammengetragen werden, um Ihre Identität zu bestätigen und betrügerische und illegale Aktivitäten zu unterbinden.</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">Nicht-persönliche Informationen</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Die zweite Art der Informationen sind nicht identifizierte und nicht identifizierbare Informationen in Bezug auf einen oder mehrere Nutzer, die durch den Gebrauch des Dienstes durch den Nutzer verfügbar gemacht oder zusammengetragen werden können ("Nicht-persönliche Informationen").</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Nicht-persönliche Informationen, die gesammelt werden, bestehen aus technischen Informationen und gesammelten Nutzungsinformationen und können unter anderem Folgendes beinhalten: das Betriebssystem des Nutzers, die Art seines Browsers, seine Bildschirmauflösung, Browser und Tastatursprache, den Klickstrom des Nutzers und Aktivitäten in den Diensten, die Zeitspanne, die der Nutzer die Dienste besucht und damit verbundene Zeitstempel, etc.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Um Zweifel zu vermeiden, werden jegliche nicht-persönlichen Informationen, die mit irgendwelchen persönlichen Daten verbunden sind oder zu denen gehören, als persönliche Daten betrachtet, solange eine solche Verbindung besteht.</p>
+                <ul class="privacy__list modern-list list-none text-slate-700 leading-relaxed space-y-3">
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Technische Informationen:</strong> Um die Funktionalität unserer Dienste zu verbessern und Ihnen eine bessere Nutzererfahrung zu bieten, sammeln wir technische Informationen, die Ihr Gerät sendet, einschließlich bestimmte Software- und Hardware-Informationen (z.B. die Art des Browsers und Betriebssystems, die Ihr Gerät nutzen, bevorzugte Spracheinstellungen, Zugriffszeit und den Namen der Domäne, von der aus Sie zu den Diensten verlinkt haben; etc.).</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Gameplay Informationen:</strong> Wir zeichnen Gameplay-Informationen auf, einschließlich unter anderem Ihrer Einzahlungen, Einsätze, Boni, Spielsitzungsdauer und Ihrer High Scores. Wir teilen und veröffentlichen derlei Informationen eventuell auch beliebig über unsere Plattformen.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Geräte- und Verbindungsinformationen:</strong> Wenn Sie die Software auf Ihr Gerät herunterladen, könnten wir Informationen vom jeweiligen Gerät, das Sie nutzen, zu Zwecken der Sicherheit, Betrugserkennung und -vermeidung sammeln. Wir können zum Beispiel Informationen bezüglich anderer Software sammeln, die gleichzeitig mit der Software läuft, um festzustellen, ob Sie Software nutzen, die mit betrügerischen Aktivitäten verknüpft ist (z.B. Roboter, Malware, etc.) oder um zu testen, ob die Verbindung, die Sie nutzen, über eine VPN oder einen Proxy läuft.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Analytik-Informationen:</strong> Wir sammeln Informationen über Ihre Nutzung der Dienste, wie etwa App-Nutzung, Log-Dateien, Nutzeraktivität (z.B. angeschaute Seiten, wieviel Zeit Sie auf einer bestimmten Seite verbracht haben, Online-Browsing, Klicks, Handlungen, etc.), Zeitstempel, Benachrichtigungen, etc. Diese Informationen werden unter anderem gesammelt, um Fehler und Bugs zu beheben, sowie für Forschungs- und Analysezwecke Ihrer Nutzung des Dienstes.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Anonyme Informationen:</strong> Wir anonymisieren oder machen die Informationen unkenntlich, die von den Diensten gesammelt werden, so dass die Information allein nicht genutzt werden kann, um Sie persönlich zu identifizieren. Unsere Nutzung und Offenlegung solcher gesammelten oder unkenntlich gemachten Informationen unterliegt keinerlei Einschränkungen im Rahmen dieser Datenschutzerklärung und wir können Sie Anderen ohne Beschränkungen und zu beliebigen Zwecken, wie Werbe- oder Marketingzwecke, offenlegen.</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    MINDERJÄHRIGE
+                </h4>
+                <div class="section-divider"></div>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Die Dienste sind nicht für Personen unter 18 Jahren oder unterhalb der Altersgrenze der Geschäftsmündigkeit, bezüglich der Nutzung der Dienste jeglicher Gesetzgebungen, je nachdem, was höher ist ("gesetzlich volljährig") gestaltet oder an sie gerichtet. Wenn Sie dem Gesetz nach nicht volljährig sind, sollten Sie weder unsere Dienste herunterladen oder nutzen, noch jedwede persönliche Daten an uns weitergeben.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed">Wir behalten uns das Recht vor, jegliche persönlichen Daten, die wir von Ihnen gesammelt haben, abzurufen und zu verifizieren. Sollte der Fall eintreten, dass wir Kenntnis erlangen, dass ein Nutzer, der gesetzlich nicht volljährig ist, irgendwelche Informationen mit uns geteilt hat, können wir solche Informationen verwerfen. Wenn Sie Grund zur Annahme haben, dass eine minderjährige Person irgendwelche Daten mit uns geteilt hat, kontaktieren Sie uns bitte unter Contact Us.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    WIE SIE UNS KONTAKTIEREN KÖNNEN
+                </h4>
+                <div class="section-divider"></div>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Wenn Sie irgendwelche allgemeinen Fragen haben zu unseren Diensten oder den Informationen, die wir über Sie gesammelt haben und wie wir diese nutzen, kontaktieren Sie uns bitte hier oder schreiben Sie einen Brief an:</p>
+                <div class="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-xl mb-4">
+                    <p class="privacy__paragraph text-slate-800 leading-relaxed">
+                        Attn: Data Protection Officer<br>
+                        Office 1/5297, Level G, Quantum House, 75, Abate Rigord Street, Malta<br>
+                        DPO@skillonnet.com
+                    </p>
+                </div>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Wir werden uns bemühen, innerhalb einer angemessenen Zeitspanne zu antworten. Bitte kontaktieren Sie uns gerne jederzeit. Wenn Sie mit unserer Antwort unzufrieden sind, können Sie sich bei der zuständigen Datenschutzaufsichtsbehörde melden.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-2">Die Plattformen werden betrieben von:</p>
+                <div class="bg-amber-50 border-l-4 border-amber-600 p-6 rounded-r-xl">
+                    <p class="privacy__paragraph text-slate-800 leading-relaxed">
+                        Attn: Data Protection Officer<br>
+                        Office 1/5297, Level G, Quantum House, 75, Abate Rigord Street, Malta<br>
+                        DPO@skillonnet.com
+                    </p>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-2xl uppercase font-black text-slate-900 mb-3 flex items-center gap-3">
+                    <span class="w-2 h-8 gradient-accent rounded-full"></span>
+                    COOKIE POLICY
+                </h4>
+                <div class="section-divider"></div>
+                <p class="privacy__paragraph text-slate-600 text-sm italic mb-4">Überarbeitet am: 22. July 2022</p>
+
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">EINLEITUNG</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Wenn Sie unsere Webseite oder Anwendungen, die wir betreiben, besuchen oder darauf zugreifen, oder wenn Sie mit unserem Content ("Services") interagieren oder ihn in Anspruch nehmen, benutzen wir (und autorisieren wir Drittparteien, sie zu nutzen) Zählpixel, Cookies, Pixel-Tags, Script-Tags, API und andere Technologien ("Tracking-Technologien").</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Die Tracking-Technologien erlauben es uns, automatisch Informationen über Sie und Ihr Verhalten online, sowie über Ihr Gerät (zum Beispiel Ihren Computer oder Ihr Mobilgerät) zu sammeln, um Ihre Navigation unserer Dienste weiterzuentwickeln, die Leistung unserer Dienste zu verbessern und Ihre Erfahrung beim Nutzen unserer Dienste zu personalisieren.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Wir nutzen diese Informationen auch, um Statistiken über die Nutzung unserer Dienste zu sammeln, Analysen durchzuführen, Content zu liefern, der auf Ihre Interessen zugeschnitten ist und Dienste an unsere Nutzer, Werber, Herausgeber, Kunden und Partner zu liefern.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed">Wir gestatten es außerdem Drittparteien, mit Tracking-Technologien Informationen über Sie zu sammeln.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">Was sind Cookies?</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Cookies sind kleine Textdateien (nur aus Buchstaben und Zahlen bestehend), die ein Webserver auf Ihrem Computer oder Mobilgerät ablegt, wenn Sie eine Webseite besuchen. Wenn sie benutzt werden, können Cookies helfen, unsere Dienste nutzerfreundlicher zu gestalten, zum Beispiel indem sie sich Ihre bevorzugte Sprache und Einstellungen merken. Sie können mehr Informationen über Cookies auf all about cookies finden.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed">Cookies sind weit verbreitet, damit Webseiten effizient arbeiten können. Die Nutzung von Cookies erlaubt es Ihnen, effizient zwischen Seiten zu navigieren. Cookies merken sich Ihre Vorlieben und gestalten die Interaktion zwischen Ihnen und den Diensten problemloser und effizienter. Cookies werden auch genutzt, um sicherzustellen, dass die Werbung, die Sie online sehen, für Sie und Ihre Interessen relevant ist.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">Tracking-Technologien speichern</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Wir speichern Tracking-Technologien, wenn Sie unsere Dienste besuchen oder darauf zugreifen (zum Beispiel, wenn Sie unsere Webseiten besuchen) – diese werden "Erstpartei-Tracking-Technologien" genannt. Zusätzlich werden Tracking-Technologien von Drittparteien gespeichert (zum Beispiel von unseren Analysedienst-Anbietern, Geschäftspartnern und Werbern), die Content auf unseren Diensten platzieren – diese werden "Drittpartei-Tracking-Technologien" genannt.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed">Beide Arten der Tracking-Technologien können entweder für die Dauer Ihres Besuches auf unseren Diensten oder für wiederholte Besuche gespeichert werden.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">Welche Arten von Tracking-Technologien nutzen wir?</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Es gibt fünf Hauptarten von Tracking-Technologien:</p>
+                <ul class="privacy__list modern-list list-none text-slate-700 leading-relaxed space-y-4">
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Unbedingt notwendige Tracking-Technologien –</strong> Diese Tracking-Technologien sind absolut notwendig, um es Ihnen zu ermöglichen, sich anzumelden, zu navigieren und die Funktionen unserer Dienste zu nutzen oder um Ihnen einen, von Ihnen angeforderten Dienst (wie Ihren Nutzernamen) anzubieten. Wir müssen für die Nutzung dieser Tracking-Technologien nicht Ihr Einverständnis einholen. Diese Tracking-Technologien können aus Gründen der Sicherheit und Integrität genutzt werden – zum Beispiel um Verletzungen unserer Richtlinien zu erkennen und als Unterstützungs- und Sicherheitsfunktionen.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Funktionalitäts-Tracking-Technologien –</strong> Diese Tracking-Technologien erlauben es unseren Diensten, sich Ihre Entscheidungen zu merken (wie Ihre Sprache) und Ihnen so verbesserte und personalisierte Funktionen anzubieten. Diese Tracking-Technologien werden zum Beispiel für die Authentifizierung genutzt (um sich an Sie zu erinnern, wenn Sie eingeloggt sind) und um andere Funktionen unserer Dienste zu unterstützen.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Leistungs-Tracking-Technologien –</strong> Diese Tracking-Technologien sammeln Informationen über Ihre Online-Aktivitäten (zum Beispiel die Dauer Ihres Besuches auf unseren Diensten), einschließlich Verhaltensdaten und Metriken für Ihre Nutzung des Contents. Diese Tracking-Technologien werden für Analysen, Forschung und um Statistiken (basierend auf gesammelten Informationen) zu erstellen genutzt.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Marketing- oder Werbe-Tracking-Technologien –</strong> Diese Tracking-Technologien werden genutzt, um maßgeschneiderte Angebote und Werbung an Sie zu liefern, die von Ihren Interessen abgeleitet werden, sowie um E-Mail-Marketing-Aktionen durchzuführen. Sie können auch genutzt werden, um die Häufigkeit in der Sie eine Werbung sehen, einzuschränken, sowie um dabei zu helfen, die Effektivität einer Werbekampagne zu messen. Sie werden normalerweise von unseren Werbern (zum Beispiel Werbe-Netzwerken) eingesetzt und liefern Erkenntnisse darüber, wie Menschen, die ihre Werbung sehen und damit interagieren, ihre Webseiten besuchen oder ihre App nutzen.</li>
+                    <li class="privacy__list-item"><strong class="privacy__text-highlight text-amber-700 font-bold">Soziale Medien Tracking-Technologien –</strong> Unsere Webseite verfügt über Funktionen für soziale Medien, wie "Like"- oder "Teilen"-Buttons von Facebook. Diese Funktionen werden entweder von einer Drittpartei angewendet oder direkt von unseren Diensten. Ihre Interaktionen mit diesen Funktionen werden von der Datenschutzerklärung des Unternehmens geregelt, das diese Funktionen zur Verfügung stellt.</li>
+                </ul>
+            </div>
+
+            <div class="content-section overflow-x-auto">
+                <table class="privacy__table modern-table w-full text-start">
+                    <thead class="table__head">
+                    <tr class="table__row">
+                        <th class="table__head-cell border-2 border-slate-700 p-3">Tracking Technologien</th>
+                        <th class="table__head-cell border-2 border-slate-700 p-3">Art</th>
+                        <th class="table__head-cell border-2 border-slate-700 p-3">Zweck</th>
+                    </tr>
+                    </thead>
+                    <tbody class="table__body bg-white">
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Analise Cookies</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Erstpartei-Tracking Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Leistungs-Tracking-Technologien<br>Diese Tracking-Technologien werden genutzt, um Informationen zu sammeln, die Ihre Interaktion mit dem Content auf unseren Diensten betreffen, zu Zwecken der Zuordnung (zum Beispiel die URL, die Sie auf die Seite gebracht hat). Wir nutzen die Informationen, um Berichte zu erstellen, Einnahmen zu errechnen und um uns zu helfen, die Dienste zu verbessern und personalisierte Produkte und Content anzubieten.</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Google Analytics</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Leistungs-Tracking-Technologien<br>Diese Cookies werden genutzt, um Informationen darüber zu sammeln, wie Besucher unsere Dienste nutzen. Wir nutzen die Informationen, um Berichte zu erstellen und die Dienste zu verbessern. Die Cookies zählen die Anzahl der Besucher, die Herkunft und besuchte Seiten.<br>Google Privacy Policy<br>Google-datenschutzerklärung</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Google Tag Manager</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Leistungs-Tracking-Technologien<br>Dieser Cookie ist mit dem Google Tag Manager verbunden, den wir nutzen, um Skripte in die einzelnen Seiten unserer Webseiten zu laden.<br>Google-Datenschutzerklärung<br>Google Privacy Policy</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Facebook</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Marketing- oder Werbe-Tracking-Technologien<br>Facebook Pixel ist ein Code, der im Header unserer Webseite platziert ist. Wir nutzen es, um ein ähnliches Publikum bei Facebook zu erreichen und unsere Werbefähigkeiten zu verbessern.<br>Facebook-Datenschutzerklärung<br>Facebook privacy policy</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Protected Media</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Unbedingt notwendige Tracking-Technologien<br>Diese Cookies werden für Netzsicherheit und Betrugserkennung sowie zu Zwecken der Vorsorge genutzt.<br>Protected Media Datenschutzerklärung<br>Protected Media privacy policy</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">LinkedIn</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Marketing- oder Werbe-Tracking-Technologien<br>LinkedIn Pixel ist ein Code im Header unserer Webseiten, der zielgerichtete Werbung basierend auf dem Browsing-Verhalten oder Interessen des Nutzers anzeigt.<br>LinkedIn-Datenschutzerklärung<br>LinkedIn Privacy Policy</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Appsflyer</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Leistungs-Tracking-Technologien<br>Diese Technologie wird genutzt, um Installierungen zu messen und zu verfolgen.<br>Appsflyer-Datenschutzerklärung<br>Appsflyer privacy policy</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Criteo</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Marketing- oder Werbe-Tracking-Technologien<br>Der Werbedienst Criteo zeigt zielgerichtete Werbung basierend auf dem Browsing-Verhalten oder Interessen des Nutzers an. Sie können die Richtlinien einsehen und die Funktion hier deaktivieren.</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Betgenius</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Marketing- oder Werbe-Tracking-Technologien<br>Betgenius erlaubt die Anzeige von zielgerichteter Werbung basierend auf dem Browsing-Verhalten oder Interessen des Nutzers. Sie können die Richtlinien einsehen und die Funktion hier deaktivieren.</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Andere Cookies</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Erst- und Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Unbedingt notwendige Tracking-Technologien<br>Diese Cookies können in internen Bereichen der Dienste angewendet werden, um die Nutzererfahrung zu personalisieren und zu vereinfachen, indem sie sich an getroffene Entscheidungen und Anmeldedaten erinnern.</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">Xtreme push</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Erst- und Drittpartei-Tracking-Technologien</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Marketing- oder Werbe-Tracking-Technologien<br>Mithilfe von Xtreme push können wir den Benutzern, die sich für diesen Dienst angemeldet haben, Web-Push-Benachrichtigungen senden. Die Informationen werden mit unseren Erstanbieter-Cookies kombiniert, um die Mitteilungen zu personalisieren.</td>
+                    </tr>
+                    <tr class="table__row">
+                        <td class="table__cell border-2 border-slate-200 p-3">MARKETING-ZÄHLPIXEL</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Drittanbieter-Tracking-Technologie</td>
+                        <td class="table__cell border-2 border-slate-200 p-3">Adoric ist eine Plattform, die es ermöglicht, aufgrund von Informationen in Cookies des Benutzers, personalisierte Meldungen auf der Website anzuzeigen. Adoric verwendet auch Cookies, um Informationen darüber zu speichern, wie Spieler auf die angezeigte Meldung reagieren.<br>Datenschutzrichtlinie</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">So verwalten Sie Ihre Cookie-Einstellungen</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Bitte beachten Sie, dass wir automatisierte Browser-Signale, die Tracking-Technologien betreffen, weder anerkennen, noch darauf antworten. Dazu gehören auch "Nicht tracken"-Anfragen. Es gibt aber verschiedene Wege, Ihre Cookie-Einstellungen zu verwalten und zu kontrollieren. Bitte denken Sie daran, dass einige der Funktionen der Dienste eventuell nicht richtig oder nicht so effizient funktionieren, wenn Sie Cookies löschen oder blockieren.</p>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">Cookies über Ihren Webbrowser ausschalten</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Die meisten Webbrowser stellen Ihnen einige allgemeine Informationen über Cookies zur Verfügung, erlauben Ihnen zu sehen, welche Cookies auf Ihrem Gerät gespeichert werden, gestatten Ihnen, sie alle oder auf individueller Basis zu löschen und erlauben es Ihnen, Cookies für alle Webseiten oder einzeln für ausgewählte Webseiten zu blockieren. Sie können außerdem Drittpartei-Cookies in der Regel separat ausschalten.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Bitte beachten Sie, dass die Einstellungen, die Ihr Browser oder Gerät bietet, oft nur für genau diesen Browser oder genau dieses Gerät gelten.</p>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed mb-4">Informationen zu Cookies können normalerweise im "Hilfe"-Bereich des Webbrowsers gefunden werden. Unten finden Sie einige Links zu einigen der am häufigsten genutzten Webbrowser:</p>
+                <ul class="privacy__list modern-list list-none text-slate-700 leading-relaxed space-y-2">
+                    <li class="privacy__list-item">Chrome</li>
+                    <li class="privacy__list-item">Chrome für Mobilgeräte</li>
+                    <li class="privacy__list-item">Internet Explorer und Microsoft Edge</li>
+                    <li class="privacy__list-item">Mozilla Firefox</li>
+                    <li class="privacy__list-item">Safari</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h4 class="privacy__title text-xl uppercase font-bold text-amber-700 mb-3">Drittpartei-Cookies abstellen</h4>
+                <p class="privacy__paragraph text-slate-700 leading-relaxed">Sie können bestimmte Cookies Dritter, die Werbezwecken dienen, deaktivieren, indem Sie die Network Advertising Initiative besuchen. Die Network Advertising Initiative und das DDA Programm zur Abmeldung finden Sie hier: <a href="https://youronlinechoices.eu" target="_blank" class="text-amber-600 hover:text-amber-700 underline">youronlinechoices.eu</a> und für Mobilgeräte: <a href="https://aboutads.info/appchoices" target="_blank" class="text-amber-600 hover:text-amber-700 underline">aboutads.info/appchoices</a></p>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<footer class="footer bg-slate-900 border-t border-amber-600/20">
+    <div class="footer__container w-[60%] max-xl:w-[80%] max-md:w-[90%] mx-auto py-12 flex flex-col items-center gap-6">
+        <div class="footer__legal-wrapper text-sm text-slate-300 uppercase font-semibold flex items-center gap-3 flex-wrap justify-center">
+            <a href="../privacy_policy" class="footer__legal-link hover:text-amber-500 transition-colors">Datenschutzrichtlinie</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../terms_and_conditions" class="footer__legal-link hover:text-amber-500 transition-colors">AGB</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../responsible_gaming" class="footer__legal-link hover:text-amber-500 transition-colors">Verantwortungsvolles Spielen</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../about_us" class="footer__legal-link hover:text-amber-500 transition-colors">Über uns</a>
+            <span class="footer__legal-divisor text-amber-600">|</span>
+            <a href="../contact_us" class="footer__legal-link hover:text-amber-500 transition-colors">Kontaktieren Sie uns</a>
+        </div>
+
+        <div class="footer__organization-wrapper flex items-center justify-center w-full gap-6 max-md:flex-wrap">
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gambleaware.org/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/gambleaware.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gamcare.org">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/gamcare.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://wirtschaftsrat.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/wirtshaftsrat.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.check-dein-spiel.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/checkdeinspiel.svg" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.spielsucht-therapie.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/spielsucht.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.gluecksspiel-behoerde.de/de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/lizenz.png" alt="organization">
+            </a>
+            <a class="footer__organization-link block hover:scale-110 transition-transform" href="https://www.bzga.de/">
+                <img class="footer__organization-icon h-8 max-md:h-10" src="../assets/bzga.png" alt="organization">
+            </a>
+        </div>
+
+        <span class="footer__copyright text-slate-400 text-xs text-center font-medium">Alle Rechte vorbehalten © 2025</span>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Alle Rechte vorbehalten. Die Spiele auf dieser Website werden von SkillOn Net Limited betrieben, einem unter der Gesetzgebung von Malta registrierten Unternehmen mit Sitz in Office 1/5297, Level G, Quantum House, 75, Abate Rigord Street, Malta. SkillOn Net Limited ist ein behördlich zugelassener Veranstalter von virtuellen Automatenspielen. Das Angebot erfolgt unter der Aufsicht der Gemeinsamen Glücksspielbehörde der Länder (GGL).
+        </p>
+
+        <p class="footer__paragraph text-slate-400 text-xs text-center leading-relaxed max-w-4xl">
+            Wenn Spielen zum Problem wird, sind wir für Sie cA Hilfe unter buwei.de oder 0800 6552255 / DPO@skillonnet.com. Spielteilnahme ab 18 Jahren.
+        </p>
+    </div>
+</footer>
+</body>
+
+</html>
